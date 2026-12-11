@@ -51,7 +51,7 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 
 ## 6. Finance
 _Details: [`finance/README.md`](finance/README.md) (FY27 budget v2) and [`finance/finance-setup.md`](finance/finance-setup.md)._
-- [~] FY27 operating budget **v2** drafted 2026-12-11 ([Google Sheet](https://docs.google.com/spreadsheets/d/1ElxphfS--3p922ahR5URaC-MZisJrNdXvucW2KZeIC4/edit)): $8.5k cash revenue, $5.2k cash expenses, $10.1k in-kind from Viv — not board-approved; Viv hours/rate and insurance quotes to confirm
+- [~] FY27 operating budget **v2** drafted 2026-12-11 ([Google Sheet](https://docs.google.com/spreadsheets/d/1KLo1U1ggf7b728knd8GctkBNHykOSjP3hC-jchHwFyg/edit)): $8.5k cash revenue, $5.6k cash expenses, $10.1k in-kind from Viv — not board-approved; Viv hours/rate and insurance quotes to confirm
 - [x] Nonprofit chart of accounts (trimmed, with 990 mapping) — `playbook/finance/chart-of-accounts.csv`
 - [ ] Bank account (blocked on bylaws adoption per Agnes); signers Agnes + Treasurer, Kalman view-only
 - [ ] Financial controls policy + banking resolution adopted (templates in `playbook/finance/`)

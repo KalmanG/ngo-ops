@@ -21,7 +21,7 @@ Work top to bottom. Each phase unblocks the next.
 - [ ] Government photo ID for every signer; signers usually must attend in person or verify online
 - [ ] Organization's address (not a P.O. box for the account address)
 - [ ] One "control person" for the bank's customer due-diligence form (nonprofits give a controlling individual, not owners)
-- [ ] Opening deposit (often the board seed gifts)
+- [ ] Opening deposit (often a seed gift from a founder or board member)
 - [ ] IRS determination letter is **not** required to open an account; some banks offer nonprofit fee waivers once you have it
 
 **Choosing the bank**
