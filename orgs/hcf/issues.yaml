@@ -98,7 +98,7 @@ issues:
     milestone: "M2 Filings & setup"
     body: |
       - [ ] Broker info pack (mission, budget, directors, volunteers/interns, events)
-      - [ ] 2–3 quotes (e.g., Nonprofits Insurance Alliance)
+      - [ ] 2–3 quotes via an independent MA broker (NIA is not writing in MA and requires a determination letter; see orgs/hcf/insurance.md)
       - [ ] Bind and save policy
   - title: "Open bank account in HCF's name"
     labels: [ws:finance, needs:signature]

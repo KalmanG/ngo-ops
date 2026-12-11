@@ -59,15 +59,15 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 - [ ] Program budget for Sleep Awareness Month
 
 ## 7. Insurance
-- [ ] ⚠️ D&O insurance — open since 2025 ("ASAP because adding unpaid interns")
+- [ ] ⚠️ D&O insurance — open since 2025 ("ASAP because adding unpaid interns"). Recommendation + broker prep sheet: [`insurance.md`](insurance.md) ($1M D&O/EPL via independent MA broker; NIA not available in MA)
 - [ ] General liability (events, e.g. in-person Boston event)
 - [ ] Volunteer accident coverage (interns)
 
 ## 8. Contracts
-- [~] Kalman Gacs Managing Director Volunteer Agreement — draft, unsigned
-- [~] Viv Web Solutions pro bono / in-kind services agreement — draft, unsigned; terms: footer credit, showcase rights, domains transfer to HCF on reimbursement
+- [~] Kalman Gacs Managing Director Volunteer Agreement — **final draft** ready for board: [`contracts/managing-director-volunteer-agreement.md`](contracts/managing-director-volunteer-agreement.md)
+- [~] Viv Web Solutions in-kind services agreement — **final draft** ready for board: [`contracts/viv-in-kind-services-agreement.md`](contracts/viv-in-kind-services-agreement.md). Fixed: domains now HCF-owned with transfer on request (was: only after reimbursement)
 - [ ] Related-party approval of Viv agreement by disinterested directors, recorded in minutes
-- [~] Volunteer Expectations Agreement v1.0 and Offer Letter v1.0 exist (Drive) — confirm they're signed by current volunteers/interns
+- [~] Offer Letter v1.0 exists (Drive); revised v1.1 + new Volunteer Agreement/Intern Addendum in [`contracts/`](contracts/README.md). Get current volunteers/interns to sign
 - [ ] Intern/university agreements
 - [ ] Signature authority resolution
 

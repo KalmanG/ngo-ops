@@ -10,6 +10,8 @@ The first organization run through it is **Health Culture Foundation Inc. (HCF)*
 |---|---|
 | `playbook/checklists/` | Generic, reusable checklists by workstream (formation, IRS exemption, state compliance, governance, policies, finance, insurance, contracts, fundraising, people, records, impact reporting). |
 | `playbook/templates/` | Fill-in-the-blank documents: board agenda, minutes, written consent, COI policy, whistleblower, document retention, gift acceptance, board impact deck outline. |
+| `playbook/templates/agreements/` | Volunteer (+ intern addendum), contractor, partner MOU, in-kind services, related-party approval. |
+| `playbook/insurance/` | Insurance guide: coverages, typical costs, policy checklist, what applications ask. |
 | `playbook/compliance-calendar.md` | Recurring federal/state deadlines, expressed relative to fiscal year end. |
 | `playbook/filings/` | Step-by-step filing guides: MA annual report, Form 1023-EZ, MA AG registration / Form PC, IRS 990 series, MA DOR. |
 | `orgs/<org>/` | One folder per nonprofit: status map (done vs missing), its own calendar, workstreams, source-document index, and `issues.yaml` (the trackable checklist). |
