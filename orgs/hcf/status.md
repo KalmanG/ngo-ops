@@ -1,0 +1,96 @@
+# HCF — done vs missing
+
+Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done · `[ ]` open · ⚠️ risk
+
+## 1. Formation & legal
+- [x] Mission/purpose defined — Articles Art. II; "Open Health Comms explainer"
+- [x] Name chosen — HEALTH CULTURE FOUNDATION INC.
+- [x] Articles of Organization filed 2025-01-24, MA SOC #202522108710 — `CorpSearchViewPDF.aspx` in HCF Drive
+- [x] EIN obtained — `CP575Notice_*.pdf`
+- [x] Fiscal year end = June 30 (Articles VII.c)
+- [ ] ⚠️ **Articles lack a 501(c)(3) purpose-limitation clause and a dissolution clause** (Art. IV says "NONE"). The 1023-EZ requires attesting the organizing document has both. Likely needs **Articles of Amendment** before filing — *confirm with counsel* (MA may satisfy dissolution via state law under Rev. Proc. 82-2, but the purpose clause still needs fixing).
+- [ ] ⚠️ Articles Art. V certifies bylaws were "duly adopted", but Drive shows only drafts (09.19.2024 and 01.20.2025). Board must formally adopt/ratify bylaws.
+- [~] Resident agent: Articles name the President as resident agent (notes say "decided we don't need one").
+- [ ] Principal office is a director's home address (public record). Consider a mailing/office address.
+
+## 2. IRS 501(c)(3) — Form 1023-EZ
+- [x] Eligibility checked (receipts ≤ $50k/yr) — Registration To-Do; budget projects $11.5k
+- [~] Narrative drafted — "Open Health Comms explainer" (programs done; expenses, funding sources, people sections say "needs to be fleshed out")
+- [ ] Fix Articles (see 1)
+- [ ] Conflict of interest policy (Kalman is Managing Director and owns Viv, which provides services to HCF → related-party)
+- [ ] Board approves filing; officers list final
+- [ ] Pay $275 on Pay.gov and submit — **by 2027-04-24**
+- [ ] ⚠️ Form 990-N for FYE 6/30/2025 (due 11/15/2025) and FYE 6/30/2026 (due 11/15/2026): no evidence filed. *Confirm with CPA* how to handle pre-determination years.
+
+## 3. Massachusetts state compliance
+- [ ] ⚠️ **SOC annual reports** due Nov 1 2025 and Nov 1 2026 — no evidence in Drive; CorpSearch lists an "Annual Report" filing type but no date. Verify; file if missing.
+- [ ] ⚠️ **State record still shows Roxana Osvart as Treasurer and sole Director**; she has moved to Hungary. File Certificate of Change of Directors/Officers after the board votes.
+- [ ] ⚠️ Only one director on record; MA practice/AG expectation is at least 3.
+- [~] AG registration: relying on small-org exemption (≤ $5k, ≤ 10 donors, all volunteers). Budget projects $11.5k revenue and grants are being pursued → **register (Form PC + Schedule A-2) before revenue crosses the exemption**, not only after 501(c)(3).
+
+## 4. Governance & board
+- [x] Board meeting held 2025-01-20 (notes in "board meeting notes"; decided Corporation structure)
+- [ ] No board meeting minutes since Jan 2025 (May 2025 was "not a board meeting")
+- [~] Board meeting agenda drafted (HCF_Board_Meeting_Agenda.docx, Jul 2026) — not held
+- [ ] Decide officer slate — **docs conflict**: Registration To-Do says Balint Treasurer + Jon Secretary; "Decisions" section says Szilvia Secretary; Articles list Balint as Clerk
+- [ ] Vote in Jon (and others: Adam Weinberg confirmed interest) to reach ≥ 3 directors
+- [ ] Board role description / expectations agreement
+- [ ] Advisory circle for non-board supporters
+- [ ] Annual board calendar
+
+## 5. Policies
+- [ ] Conflict of interest (urgent — related-party agreements)
+- [ ] Whistleblower
+- [ ] Document retention
+- [ ] Gift acceptance
+- [ ] Financial controls / expense approval
+- [ ] Code of conduct covering volunteers & interns
+- [ ] Content/IP licensing policy (open sharing is core to the mission)
+
+## 6. Finance
+- [~] Year 1 operating budget drafted (FY27: $11.5k revenue, $4.7k expenses) — not board-approved
+- [x] Nonprofit chart of accounts drafted (budget sheet "Categories to use")
+- [ ] Bank account (blocked on bylaws adoption per Agnes)
+- [ ] QuickBooks / accounting system
+- [ ] Donation processing
+- [ ] In-kind tracking for Viv services and volunteer hours
+- [ ] Program budget for Sleep Awareness Month
+
+## 7. Insurance
+- [ ] ⚠️ D&O insurance — open since 2025 ("ASAP because adding unpaid interns")
+- [ ] General liability (events, e.g. in-person Boston event)
+- [ ] Volunteer accident coverage (interns)
+
+## 8. Contracts
+- [~] Kalman Gacs Managing Director Volunteer Agreement — draft, unsigned
+- [~] Viv Web Solutions pro bono / in-kind services agreement — draft, unsigned; terms: footer credit, showcase rights, domains transfer to HCF on reimbursement
+- [ ] Related-party approval of Viv agreement by disinterested directors, recorded in minutes
+- [~] Volunteer Expectations Agreement v1.0 and Offer Letter v1.0 exist (Drive) — confirm they're signed by current volunteers/interns
+- [ ] Intern/university agreements
+- [ ] Signature authority resolution
+
+## 9. Fundraising readiness
+- [ ] Determination letter (blocked on 1023-EZ)
+- [ ] Funder packet (bylaws, articles, board list, budget, last 3 minutes)
+- [~] Funding sources brainstormed (EA Funds, GiveWell, Open Phil, PHIN, sponsorships); "HCF Sleep Possible Grants 2026-2027" and "HCF Collab Opportunities 2026" trackers exist
+- [ ] Fundraising plan with targets
+- [ ] Donation page
+
+## 10. People & volunteers
+- [~] Volunteer program in design; intern cohorts recruiting (Johns Hopkins etc.)
+- [~] Offer letter + volunteer expectations templates exist
+- [ ] Unpaid internship compliance check
+- [ ] Onboarding/offboarding checklist (reuse Viv offboarding playbook)
+
+## 11. Records & systems
+- [x] HCF Drive folder holds formation docs
+- [~] health-culture.org email in use (kalman@health-culture.org) — confirm Google Workspace is in HCF's name
+- [ ] ⚠️ Notes say "save passwords and username in a Google Drive sheet" — use a password manager instead
+- [ ] Domains (sleepliteracy.org, sleepawarenessmonth.org) owned by Viv until reimbursement — document in Viv agreement
+- [ ] Organize Drive into standard folder structure
+- [ ] TechSoup / Google for Nonprofits (after determination)
+
+## 12. Impact & board reporting
+- [~] Program activity exists (Sleep Awareness Month results, Student Sleep Week, internships) but no KPI set or dashboard
+- [ ] Board impact presentation (outline: `playbook/templates/board-impact-presentation.md`)
+- [ ] Annual impact report

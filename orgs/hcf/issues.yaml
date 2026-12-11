@@ -1,0 +1,116 @@
+# Trackable checklist for HCF. Run: python3 scripts/create_issues.py orgs/hcf/issues.yaml --repo KalmanG/ngo-ops
+org: hcf
+milestones:
+  - title: "M1 Board action"
+    due_on: "2027-01-15"
+  - title: "M2 Filings & setup"
+    due_on: "2027-02-15"
+  - title: "M3 501(c)(3) filed"
+    due_on: "2027-03-15"
+issues:
+  - title: "Decide officer slate and directors (≥3)"
+    labels: [ws:board, needs:decision, priority:now]
+    milestone: "M1 Board action"
+    body: |
+      Docs conflict: Balint Treasurer + Jon Secretary vs Szilvia Secretary; Articles list Balint as Clerk; Roxana (Treasurer/Director on record) has left.
+      - [ ] President
+      - [ ] Treasurer
+      - [ ] Clerk/Secretary
+      - [ ] Directors (≥3): Agnes, Balint, Jon?, Adam Weinberg?
+  - title: "Assemble board packet"
+    labels: [ws:board, priority:now]
+    milestone: "M1 Board action"
+    body: |
+      - [ ] Final bylaws (reconcile 09.19.2024 vs 01.20.2025 drafts)
+      - [ ] COI, whistleblower, retention, gift acceptance policies (playbook/templates)
+      - [ ] FY27 budget
+      - [ ] Kalman MD agreement + Viv in-kind agreement (final)
+      - [ ] Unanimous written consent (playbook/templates/unanimous-written-consent.md)
+      - [ ] Impact update (see board impact presentation issue)
+  - title: "Board action: adopt bylaws, elect officers, adopt policies, approve budget & agreements"
+    labels: [ws:board, needs:signature, priority:now]
+    milestone: "M1 Board action"
+    body: |
+      Via meeting (agenda drafted Jul 2026) or unanimous written consent. Kalman/Viv agreement approved by disinterested directors with Kalman recused; record in minutes.
+      - [ ] Bylaws adopted/ratified
+      - [ ] Officers + directors elected
+      - [ ] Policies adopted
+      - [ ] FY27 budget approved
+      - [ ] Agreements approved
+      - [ ] Authorize bank account, 1023-EZ, state filings, D&O
+      - [ ] Minutes / signed consent saved to Drive
+  - title: "Articles of Amendment: add 501(c)(3) purpose and dissolution clauses"
+    labels: [ws:legal, needs:filing, needs:signature]
+    milestone: "M2 Filings & setup"
+    body: |
+      Articles Art. IV = "NONE". 1023-EZ requires attesting organizing document limits purposes to 501(c)(3) and dedicates assets on dissolution. Confirm with counsel; file with MA SOC.
+  - title: "File Certificate of Change of Directors/Officers with MA SOC"
+    labels: [ws:legal, ws:state, needs:filing]
+    milestone: "M2 Filings & setup"
+    body: State record still shows Roxana Osvart as Treasurer and only director.
+  - title: "Verify MA annual reports for Nov 2025 and Nov 2026; file any missing"
+    labels: [ws:state, needs:filing, priority:now]
+    milestone: "M2 Filings & setup"
+    body: Check CorpSearch filing history. Missing reports risk involuntary dissolution.
+  - title: "Ask CPA about Form 990-N for FYE 6/2025 and 6/2026"
+    labels: [ws:irs, needs:decision]
+    milestone: "M2 Filings & setup"
+  - title: "Finish 1023-EZ narrative"
+    labels: [ws:irs, priority:now]
+    milestone: "M3 501(c)(3) filed"
+    body: |
+      Explainer doc: expenses, funding sources, who-does-what still "needs to be fleshed out".
+      - [ ] Activities narrative (what/who/where/%time/%budget)
+      - [ ] NTEE code
+      - [ ] Officers list with addresses
+      - [ ] Related-party disclosure (Viv / Kalman)
+  - title: "File Form 1023-EZ (deadline for retroactive exemption: 2027-04-24)"
+    labels: [ws:irs, needs:filing, needs:signature]
+    milestone: "M3 501(c)(3) filed"
+    body: Pay $275 via Pay.gov. Blocked by Articles amendment + board action.
+  - title: "Register with MA AG (Form PC + Schedule A-2) before revenue exceeds $5k"
+    labels: [ws:state, needs:filing]
+    milestone: "M3 501(c)(3) filed"
+  - title: "Bind D&O insurance (+ general liability, volunteer accident)"
+    labels: [ws:insurance, needs:decision, priority:now]
+    milestone: "M2 Filings & setup"
+    body: |
+      - [ ] Broker info pack (mission, budget, directors, volunteers/interns, events)
+      - [ ] 2–3 quotes (e.g., Nonprofits Insurance Alliance)
+      - [ ] Bind and save policy
+  - title: "Open bank account in HCF's name"
+    labels: [ws:finance, needs:signature]
+    milestone: "M2 Filings & setup"
+  - title: "Set up QuickBooks with chart of accounts from budget sheet"
+    labels: [ws:finance]
+    milestone: "M2 Filings & setup"
+  - title: "Track in-kind contributions (Viv services) and volunteer hours"
+    labels: [ws:finance, ws:contracts]
+  - title: "Finalize Kalman Gacs Managing Director volunteer agreement"
+    labels: [ws:contracts, needs:signature]
+    milestone: "M1 Board action"
+  - title: "Finalize Viv Web Solutions in-kind/pro bono agreement (incl. domain terms)"
+    labels: [ws:contracts, needs:signature]
+    milestone: "M1 Board action"
+  - title: "Inventory volunteers/interns and confirm signed agreements"
+    labels: [ws:people, ws:contracts]
+  - title: "Board impact presentation"
+    labels: [ws:impact, priority:now]
+    milestone: "M1 Board action"
+    body: |
+      Outline: playbook/templates/board-impact-presentation.md
+      - [ ] Sleep Awareness Month results (reach, partners, speakers, events)
+      - [ ] SleepLiteracy.org / sites traffic
+      - [ ] Student Sleep Week
+      - [ ] Internship cohorts
+      - [ ] Org health (this repo's status) + asks of the board
+  - title: "Define KPIs and quarterly dashboard"
+    labels: [ws:impact]
+  - title: "Funder packet + fundraising plan"
+    labels: [ws:fundraising]
+  - title: "Move credentials to a password manager; org-owned accounts"
+    labels: [ws:records]
+  - title: "Reorganize HCF Drive into standard folders"
+    labels: [ws:records]
+  - title: "Set annual compliance reminders (calendar)"
+    labels: [ws:state, ws:irs]
