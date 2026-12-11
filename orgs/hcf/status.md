@@ -24,7 +24,7 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 
 ## 3. Massachusetts state compliance
 - [ ] ⚠️ **SOC annual reports** due Nov 1 2025 and Nov 1 2026 — no evidence in Drive; CorpSearch lists an "Annual Report" filing type but no date. Verify; file if missing.
-- [ ] ⚠️ **State record still shows Roxana Osvart as Treasurer and sole Director**; she has moved to Hungary. File Certificate of Change of Directors/Officers after the board votes.
+- [ ] ⚠️ **State record shows Roxana Osvart as Treasurer and sole Director.** She now lives in Hungary but may stay on (undecided). A director living abroad is fine; she'd sign electronically. If the Treasurer role moves to Balint, file a Certificate of Change after the board votes.
 - [ ] ⚠️ Only one director on record; MA practice/AG expectation is at least 3.
 - [~] AG registration: relying on small-org exemption (≤ $5k, ≤ 10 donors, all volunteers). Budget projects $11.5k revenue and grants are being pursued → **register (Form PC + Schedule A-2) before revenue crosses the exemption**, not only after 501(c)(3).
 

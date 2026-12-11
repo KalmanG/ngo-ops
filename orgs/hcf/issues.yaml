@@ -12,11 +12,11 @@ issues:
     labels: [ws:board, needs:decision, priority:now]
     milestone: "M1 Board action"
     body: |
-      Roxana (Treasurer/Director on record) has left. Plan: elect Jon as Clerk/Secretary in the board consent (he is willing, not yet elected).
+      Roxana (Treasurer/Director on record) lives in Hungary now and may stay on; decide whether she stays as director and/or Treasurer (she can sign remotely). Plan: elect Jon as Clerk/Secretary in the board consent (he is willing, not yet elected).
       - [ ] President: Agnes (continuing)
       - [ ] Treasurer: Balint (confirm willing; currently Clerk on record)
       - [x] Clerk/Secretary: Jon agreed to serve; elect in board consent
-      - [ ] Directors (≥3): Agnes, Balint, Jon?, Adam Weinberg?
+      - [ ] Directors (≥3): Agnes, Balint, Jon, Roxana (if staying)?, Adam Weinberg?
   - title: "Assemble board packet"
     labels: [ws:board, priority:now]
     milestone: "M1 Board action"
@@ -47,7 +47,7 @@ issues:
   - title: "File Certificate of Change of Directors/Officers with MA SOC"
     labels: [ws:legal, ws:state, needs:filing]
     milestone: "M2 Filings & setup"
-    body: State record still shows Roxana Osvart as Treasurer and only director.
+    body: State record shows Roxana Osvart as Treasurer and only director. File after the board decides the slate.
   - title: "Verify MA annual reports for Nov 2025 and Nov 2026; file any missing"
     labels: [ws:state, needs:filing, priority:now]
     milestone: "M2 Filings & setup"
