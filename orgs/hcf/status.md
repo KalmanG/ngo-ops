@@ -23,7 +23,7 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 - [ ] ⚠️ Form 990-N for FYE 6/30/2025 (due 11/15/2025) and FYE 6/30/2026 (due 11/15/2026): no evidence filed. *Confirm with CPA* how to handle pre-determination years.
 
 ## 3. Massachusetts state compliance
-- [ ] ⚠️ **SOC annual reports** due Nov 1 2025 and Nov 1 2026 — no evidence in Drive; CorpSearch lists an "Annual Report" filing type but no date. Verify; file if missing.
+- [ ] ⚠️⚠️ **SOC annual reports for 2025 and 2026 were NOT filed** — CorpSearch filing history (checked 2026-12-11) shows only the Articles of Organization. Two missed years can trigger involuntary dissolution (c.180 §26A). File both now.
 - [ ] ⚠️ **State record shows Roxana Osvart as Treasurer and sole Director.** She now lives in Hungary but may stay on (undecided). A director living abroad is fine; she'd sign electronically. If the Treasurer role moves to Balint, file a Certificate of Change after the board votes.
 - [ ] ⚠️ Only one director on record; MA practice/AG expectation is at least 3.
 - [~] AG registration: relying on small-org exemption (≤ $5k, ≤ 10 donors, all volunteers). Budget projects $11.5k revenue and grants are being pursued → **register (Form PC + Schedule A-2) before revenue crosses the exemption**, not only after 501(c)(3).
@@ -33,7 +33,7 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 - [ ] No board meeting minutes since Jan 2025 (May 2025 was "not a board meeting")
 - [~] Board meeting agenda drafted (HCF_Board_Meeting_Agenda.docx, Jul 2026) — not held
 - [~] Officer slate: **Jon to be elected Clerk/Secretary** (willing, per Kalman 2026-12-11; not yet elected). Balint moves from Clerk to Treasurer (to confirm he's willing). Agnes stays President
-- [ ] Vote in Jon (and others: Adam Weinberg confirmed interest) to reach ≥ 3 directors
+- [ ] Board of **4 directors**, staggered **2-year terms** (2 up now / 2 in two years) — see [`written-consent-draft.md`](written-consent-draft.md) and [`bylaws-review.md`](bylaws-review.md)
 - [ ] Board role description / expectations agreement
 - [ ] Advisory circle for non-board supporters
 - [ ] Annual board calendar

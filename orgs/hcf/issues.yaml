@@ -48,10 +48,10 @@ issues:
     labels: [ws:legal, ws:state, needs:filing]
     milestone: "M2 Filings & setup"
     body: State record shows Roxana Osvart as Treasurer and only director. File after the board decides the slate.
-  - title: "Verify MA annual reports for Nov 2025 and Nov 2026; file any missing"
+  - title: "File overdue MA annual reports (2025 and 2026)"
     labels: [ws:state, needs:filing, priority:now]
-    milestone: "M2 Filings & setup"
-    body: Check CorpSearch filing history. Missing reports risk involuntary dissolution.
+    milestone: "M1 Board action"
+    body: CorpSearch filing history (2026-12-11) shows only the Articles. Two missed years risk involuntary dissolution under c.180 §26A. File online at the Corporations Division (~$15 + e-fee each).
   - title: "Ask CPA about Form 990-N for FYE 6/2025 and 6/2026"
     labels: [ws:irs, needs:decision]
     milestone: "M2 Filings & setup"
@@ -94,6 +94,10 @@ issues:
     milestone: "M1 Board action"
   - title: "Inventory volunteers/interns and confirm signed agreements"
     labels: [ws:people, ws:contracts]
+  - title: "Revise bylaws: 4 directors, staggered 2-year terms, cleanup"
+    labels: [ws:board, ws:legal, priority:now]
+    milestone: "M1 Board action"
+    body: See orgs/hcf/bylaws-review.md (10 changes).
   - title: "Board impact presentation"
     labels: [ws:impact, priority:now]
     milestone: "M1 Board action"
