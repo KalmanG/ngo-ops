@@ -9,15 +9,15 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 - [x] EIN obtained — `CP575Notice_*.pdf`
 - [x] Fiscal year end = June 30 (Articles VII.c)
 - [ ] ⚠️ **Articles lack a 501(c)(3) purpose-limitation clause and a dissolution clause** (Art. IV says "NONE"). The 1023-EZ requires attesting the organizing document has both. Likely needs **Articles of Amendment** before filing — *confirm with counsel* (MA may satisfy dissolution via state law under Rev. Proc. 82-2, but the purpose clause still needs fixing).
-- [ ] ⚠️ Articles Art. V certifies bylaws were "duly adopted", but Drive shows only drafts (09.19.2024 and 01.20.2025). Board must formally adopt/ratify bylaws.
+- [ ] ⚠️ Articles Art. V certifies bylaws were "duly adopted", but Drive shows only drafts (09.19.2024 and 01.20.2025). Board must formally adopt/ratify bylaws. → revised By-laws + ratification drafted in [`governance/`](governance/README.md).
 - [~] Resident agent: Articles name the President as resident agent (notes say "decided we don't need one").
 - [ ] Principal office is a director's home address (public record). Consider a mailing/office address.
 
 ## 2. IRS 501(c)(3) — Form 1023-EZ
 - [x] Eligibility checked (receipts ≤ $50k/yr) — Registration To-Do; budget projects $11.5k
 - [~] Narrative drafted — "Open Health Comms explainer" (programs done; expenses, funding sources, people sections say "needs to be fleshed out")
-- [ ] Fix Articles (see 1)
-- [ ] Conflict of interest policy (Kalman is Managing Director and owns Viv, which provides services to HCF → related-party)
+- [~] Fix Articles (see 1) — [Articles of Amendment drafted](governance/articles-of-amendment-501c3.md), incl. Art. III "one class of members" conflict; counsel review
+- [~] Conflict of interest policy drafted ([governance/](governance/conflict-of-interest-policy.md)) (Kalman is Managing Director and owns Viv, which provides services to HCF → related-party)
 - [ ] Board approves filing; officers list final
 - [ ] Pay $275 on Pay.gov and submit — **by 2027-04-24**
 - [~] Eligibility worksheet run 2026-12-11: eligible for 1023-EZ if 3-year receipts stay ≤ $50k and Articles are amended. Prefilled answers: [`filings/02-form-1023-ez-worksheet.md`](filings/02-form-1023-ez-worksheet.md)
@@ -35,39 +35,41 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 - [ ] No board meeting minutes since Jan 2025 (May 2025 was "not a board meeting")
 - [~] Board meeting agenda drafted (HCF_Board_Meeting_Agenda.docx, Jul 2026) — not held
 - [~] Officer slate: **Jon to be elected Clerk/Secretary** (willing, per Kalman 2026-12-11; not yet elected). Balint moves from Clerk to Treasurer (to confirm he's willing). Agnes stays President
-- [ ] Board of **4 directors**, staggered **2-year terms** (2 up now / 2 in two years) — see [`written-consent-draft.md`](written-consent-draft.md) and [`bylaws-review.md`](bylaws-review.md)
+- [ ] Board of **4 directors**, staggered **2-year terms** (2 up now / 2 in two years) — drafted in [`governance/`](governance/README.md) (By-laws, written consent)
 - [ ] Board role description / expectations agreement
 - [ ] Advisory circle for non-board supporters
 - [ ] Annual board calendar
 
 ## 5. Policies
-- [ ] Conflict of interest (urgent — related-party agreements)
-- [ ] Whistleblower
-- [ ] Document retention
-- [ ] Gift acceptance
-- [ ] Financial controls / expense approval
+- [~] Conflict of interest (urgent — related-party agreements) — drafted, [`governance/conflict-of-interest-policy.md`](governance/conflict-of-interest-policy.md); needs board adoption
+- [~] Whistleblower — drafted, [`governance/whistleblower-policy.md`](governance/whistleblower-policy.md); needs board adoption
+- [~] Document retention — drafted, [`governance/document-retention-policy.md`](governance/document-retention-policy.md); needs board adoption
+- [~] Gift acceptance — drafted, [`governance/gift-acceptance-policy.md`](governance/gift-acceptance-policy.md); needs board adoption
+- [~] Financial controls / expense approval — drafted, [`governance/expense-reimbursement-policy.md`](governance/expense-reimbursement-policy.md); needs board adoption
 - [ ] Code of conduct covering volunteers & interns
 - [ ] Content/IP licensing policy (open sharing is core to the mission)
 
 ## 6. Finance
-- [~] Year 1 operating budget drafted (FY27: $11.5k revenue, $4.7k expenses) — not board-approved
-- [x] Nonprofit chart of accounts drafted (budget sheet "Categories to use")
-- [ ] Bank account (blocked on bylaws adoption per Agnes)
+_Details: [`finance/README.md`](finance/README.md) (FY27 budget v2) and [`finance/finance-setup.md`](finance/finance-setup.md)._
+- [~] FY27 operating budget **v2** drafted 2026-12-11 ([Google Sheet](https://docs.google.com/spreadsheets/d/1ElxphfS--3p922ahR5URaC-MZisJrNdXvucW2KZeIC4/edit)): $8.5k cash revenue, $5.2k cash expenses, $10.1k in-kind from Viv — not board-approved; Viv hours/rate and insurance quotes to confirm
+- [x] Nonprofit chart of accounts (trimmed, with 990 mapping) — `playbook/finance/chart-of-accounts.csv`
+- [ ] Bank account (blocked on bylaws adoption per Agnes); signers Agnes + Treasurer, Kalman view-only
+- [ ] Financial controls policy + banking resolution adopted (templates in `playbook/finance/`)
 - [ ] QuickBooks / accounting system
 - [ ] Donation processing
-- [ ] In-kind tracking for Viv services and volunteer hours
-- [ ] Program budget for Sleep Awareness Month
+- [~] In-kind tracking set up (In-Kind Log + Volunteer Hours tabs in the budget Sheet); Viv to send monthly hours starting with Jul–Dec 2026
+- [~] Program budget for Sleep Awareness Month ($1.5k in FY27 v2; confirm month)
 
 ## 7. Insurance
-- [ ] ⚠️ D&O insurance — open since 2025 ("ASAP because adding unpaid interns")
+- [ ] ⚠️ D&O insurance — open since 2025 ("ASAP because adding unpaid interns"). Recommendation + broker prep sheet: [`insurance.md`](insurance.md) ($1M D&O/EPL via independent MA broker; NIA not available in MA)
 - [ ] General liability (events, e.g. in-person Boston event)
 - [ ] Volunteer accident coverage (interns)
 
 ## 8. Contracts
-- [~] Kalman Gacs Managing Director Volunteer Agreement — draft, unsigned
-- [~] Viv Web Solutions pro bono / in-kind services agreement — draft, unsigned; terms: footer credit, showcase rights, domains transfer to HCF on reimbursement
+- [~] Kalman Gacs Managing Director Volunteer Agreement — **final draft** ready for board: [`contracts/managing-director-volunteer-agreement.md`](contracts/managing-director-volunteer-agreement.md)
+- [~] Viv Web Solutions in-kind services agreement — **final draft** ready for board: [`contracts/viv-in-kind-services-agreement.md`](contracts/viv-in-kind-services-agreement.md). Fixed: domains now HCF-owned with transfer on request (was: only after reimbursement)
 - [ ] Related-party approval of Viv agreement by disinterested directors, recorded in minutes
-- [~] Volunteer Expectations Agreement v1.0 and Offer Letter v1.0 exist (Drive) — confirm they're signed by current volunteers/interns
+- [~] Offer Letter v1.0 exists (Drive); revised v1.1 + new Volunteer Agreement/Intern Addendum in [`contracts/`](contracts/README.md). Get current volunteers/interns to sign
 - [ ] Intern/university agreements
 - [ ] Signature authority resolution
 

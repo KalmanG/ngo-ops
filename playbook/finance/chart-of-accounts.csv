@@ -1,0 +1,45 @@
+Account,Name,Type,Form 990 mapping,Notes
+1000,Operating Checking,Asset - Bank,Part X line 1,Org-name account with EIN; two authorized signers
+1010,Savings / Reserve,Asset - Bank,Part X line 2,Optional until reserves exceed ~3 months of expenses
+1050,Payment Processor Clearing (Stripe/PayPal/donation platform),Asset - Bank,Part X line 1,Gross gifts in; fees out; transfers to 1000
+1200,Grants & Pledges Receivable,Asset,Part X line 7,Unconditional promises to give not yet received
+1300,Prepaid Expenses,Asset,Part X line 9,e.g. annual insurance premium paid up front
+2000,Accounts Payable,Liability,Part X line 17,Bills received but not yet paid
+2050,Reimbursements Due to Volunteers,Liability,Part X line 17,Approved out-of-pocket costs owed back (with receipts)
+2100,Credit Card Payable,Liability,Part X line 17,Only if the board authorizes an org card
+2300,Refundable Advances / Deferred Revenue,Liability,Part X line 21,Conditional grants received before conditions are met
+3000,Net Assets Without Donor Restrictions,Net Assets,Part X line 27,
+3100,Net Assets With Donor Restrictions,Net Assets,Part X line 28,Track restricted grants by class or sub-account
+4100,Individual Contributions,Revenue - Contributions,Part VIII line 1f,Includes online gifts gross of processing fees
+4110,Board Contributions,Revenue - Contributions,Part VIII line 1f,Track separately: funders ask for % board giving
+4120,Corporate Contributions & Sponsorships (no substantial return benefit),Revenue - Contributions,Part VIII line 1f,
+4130,Foundation Grants - Without Donor Restrictions,Revenue - Contributions,Part VIII line 1f,
+4131,Foundation Grants - With Donor Restrictions,Revenue - Contributions,Part VIII line 1f,Release to 3000 as conditions/purpose are met
+4140,Government Grants,Revenue - Contributions,Part VIII line 1e,
+4170,In-Kind Contributions (parent),Revenue - In-kind,Not reported on 990 Part VIII line 1 (Sch. M if > $25k noncash),GAAP only: donated services/use of facilities are excluded from 990 revenue
+4171,Contributed Professional Services,Revenue - In-kind,See 4170,Specialized skills the org would otherwise buy (web dev; legal; accounting)
+4172,Contributed Use of Facilities / Hosting / Software,Revenue - In-kind,See 4170,
+4173,Contributed Goods & Materials,Revenue - In-kind,Part VIII line 1g (noncash),Goods ARE reported on the 990
+4260,Special Event Revenue,Revenue - Earned,Part VIII line 8,Separate contribution portion of tickets above fair value of benefits
+4220,Program Service Revenue,Revenue - Earned,Part VIII line 2,Course/workshop fees etc.
+4300,Interest Income,Revenue - Other,Part VIII line 3,
+5110,Program Delivery Costs,Expense,Part IX line 24 (by function),Class = Program
+5140,Website & Content Production,Expense,Part IX line 24,Class = Program unless org-wide
+5170,Stipends & Awards,Expense,Part IX line 2-3,Check intern/volunteer stipend tax treatment first
+5250,Independent Contractors,Expense,Part IX line 11g,Collect W-9 before paying; 1099-NEC at $2,000+ for payments from 2026 (was $600)
+5300,Accounting & Bookkeeping,Expense,Part IX line 11c,
+5320,Legal,Expense,Part IX line 11b,
+5400,Fundraising Event Costs,Expense,Part VIII line 8b / Part IX,
+5410,Payment Processing Fees,Expense,Part IX line 24,Record fees separately; don't net against gifts
+5520,"Office, Postage & Printing",Expense,Part IX line 13,
+5600,Travel,Expense,Part IX line 17,Mileage at IRS charity rate only if reimbursed
+5700,Marketing & Outreach,Expense,Part IX line 12,
+5800,Software Subscriptions,Expense,Part IX line 14,
+5810,Website Hosting & Domains,Expense,Part IX line 14,
+5900,In-Kind Expense - Professional Services,Expense - In-kind,Not on 990 Part IX,Matches 4171; assign class by use
+5910,In-Kind Expense - Facilities/Hosting/Software,Expense - In-kind,Not on 990 Part IX,Matches 4172
+5930,Insurance (D&O; General Liability; Volunteer Accident),Expense,Part IX line 23,
+5950,Licenses; Registrations & Filing Fees,Expense,Part IX line 24,IRS; MA SOC; MA AG fees
+5960,Bank Fees,Expense,Part IX line 24,
+5970,Board & Governance,Expense,Part IX line 24,Class = Management & General
+5990,Contingency / Miscellaneous,Expense,Part IX line 24,Budget only; reclassify actuals to a real account

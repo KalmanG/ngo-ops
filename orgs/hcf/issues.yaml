@@ -21,11 +21,13 @@ issues:
     labels: [ws:board, priority:now]
     milestone: "M1 Board action"
     body: |
-      - [ ] Final bylaws (reconcile 09.19.2024 vs 01.20.2025 drafts)
-      - [ ] COI, whistleblower, retention, gift acceptance policies (playbook/templates)
+      - [x] Final bylaws drafted (orgs/hcf/governance/bylaws.md)
+      - [x] COI, whistleblower, retention, gift acceptance, expense reimbursement policies drafted (orgs/hcf/governance/)
+      - [x] Articles of Amendment drafted (orgs/hcf/governance/articles-of-amendment-501c3.md)
+      - [ ] Settle open decisions (orgs/hcf/governance/README.md) and counsel review
       - [ ] FY27 budget
       - [ ] Kalman MD agreement + Viv in-kind agreement (final)
-      - [ ] Unanimous written consent (playbook/templates/unanimous-written-consent.md)
+      - [x] Two-part written consent drafted (orgs/hcf/governance/written-consent.md)
       - [ ] Impact update (see board impact presentation issue)
   - title: "Board action: adopt bylaws, elect officers, adopt policies, approve budget & agreements"
     labels: [ws:board, needs:signature, priority:now]
@@ -98,7 +100,7 @@ issues:
     milestone: "M2 Filings & setup"
     body: |
       - [ ] Broker info pack (mission, budget, directors, volunteers/interns, events)
-      - [ ] 2–3 quotes (e.g., Nonprofits Insurance Alliance)
+      - [ ] 2–3 quotes via an independent MA broker (NIA is not writing in MA and requires a determination letter; see orgs/hcf/insurance.md)
       - [ ] Bind and save policy
   - title: "Open bank account in HCF's name"
     labels: [ws:finance, needs:signature]
@@ -119,7 +121,7 @@ issues:
   - title: "Revise bylaws: 4 directors, staggered 2-year terms, cleanup"
     labels: [ws:board, ws:legal, priority:now]
     milestone: "M1 Board action"
-    body: See orgs/hcf/bylaws-review.md (10 changes).
+    body: Drafted in orgs/hcf/governance/bylaws.md (changes listed in orgs/hcf/governance/README.md). Remaining - counsel review and adoption via the written consent.
   - title: "Board impact presentation"
     labels: [ws:impact, priority:now]
     milestone: "M1 Board action"

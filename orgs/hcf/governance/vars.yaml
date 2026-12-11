@@ -1,0 +1,75 @@
+# Values for scripts/render_governance.py. Edit here, then re-run:
+#   python3 scripts/render_governance.py orgs/hcf
+# Hand-written HCF files (not rendered): README.md, written-consent.md
+
+render:
+  - bylaws
+  - articles-of-amendment-501c3
+  - conflict-of-interest-policy
+  - whistleblower-policy
+  - document-retention-policy
+  - gift-acceptance-policy
+  - expense-reimbursement-policy
+
+header: |
+  > **DRAFT for Board adoption — not yet adopted.** Health Culture Foundation Inc. Generated from `playbook/templates/{template}.md` with `orgs/hcf/governance/vars.yaml`; edit those, not this file. Not legal advice: HCF's counsel should review before signing. Items in `[brackets]` need a decision.
+
+vars:
+  ORG_LEGAL_NAME: Health Culture Foundation Inc.
+  ORG_SHORT: HCF
+  FORMATION_DATE: January 24, 2025
+  ADOPTION_DATE: "[effective date of the 2027 written consent]"
+  PRINCIPAL_OFFICE: 57 Newcomb St, Arlington, MA 02474
+  SOC_ID: "001864109"
+  MISSION: >-
+    to foster a cultural shift in public health toward collaboration among government,
+    nonprofits and the private sector, and to make communication tools, research,
+    data and educational resources openly available, including through public
+    education on sleep health and other health topics.
+  BOARD_MAX: ten (10)
+  BOARD_SIZE: four (4)
+  DIRECTOR_SKILLS: >-
+    public health, health communications, sleep and behavioral health research,
+    education, technology and data, law, finance and accounting, fundraising and
+    partnerships
+  CLASS_A_FIRST_EXPIRY: April 2027
+  CLASS_B_FIRST_EXPIRY: April 2028
+  ANNUAL_MEETING_MONTH: April
+  MIN_MEETINGS_PER_YEAR: three (3)
+  FISCAL_YEAR_END: June 30
+  ARTICLES_AMENDED: II, III and IV
+  AMENDMENT_ADOPTION_DATE: "[effective date of the written consent]"
+  SPECIFIC_PURPOSE: >-
+    to promote a cultural transformation in how public health is approached by
+    encouraging collaboration and partnership among government agencies, nonprofit
+    organizations and the private sector, and to educate the public by creating and
+    openly sharing health communication tools, research findings, data and
+    educational resources.
+  PRESIDENT: Agnes Mate
+  TREASURER: "[Balint Bene — to confirm]"
+  CLERK: "[Jon surname]"
+  WHISTLEBLOWER_CHANNEL: "[an anonymous web form owned by HCF's Google Workspace, delivered to the President and one other director]"
+  RECORDS_LOCATION: the HCF shared drive in the health-culture.org Google Workspace
+  LARGE_GIFT_THRESHOLD: "$5,000"
+  EXCLUDED_DONOR_CATEGORIES: tobacco and vaping companies, and any other category the Board excludes by resolution
+  SPEND_LIMIT_SINGLE: "$500"
+  SPEND_LIMIT_DUAL: "$2,500"
+  PREAPPROVAL_THRESHOLD: "$100"
+  MEAL_LIMIT: "$75"
+  MILEAGE_RATE_NOTE: the Treasurer confirms the current rate on irs.gov each January
+  KNOWN_INTERESTS_SCHEDULE: |
+    ## Schedule 1 — Interests disclosed at adoption (HCF)
+
+    | Interested Person | Role at HCF | Interest | Transactions affected | Handling |
+    |---|---|---|---|---|
+    | Kalman Gacs | Managing Director (volunteer, not a director) | Owner of Viv Web Solutions [confirm exact legal name/entity type] | (1) Managing Director Volunteer Agreement; (2) Viv Web Solutions Pro Bono / In-Kind Services Agreement, under which Viv provides web and technology services and receives footer credit and showcase rights, and holds the domains sleepliteracy.org and sleepawarenessmonth.org until HCF reimburses their cost; (3) any future payment, reimbursement or domain transfer between HCF and Viv | Kalman discloses in writing and does not take part in deliberation or approval. Disinterested directors approve each agreement and any payment, record fair value of in-kind services, and review the arrangement each year at the annual meeting. |
+    | [Any director who is a Family Member of Kalman Gacs, or has any interest in Viv] | Director | [Family relationship / interest] | Same as above | Treated as an Interested Person: discloses, abstains, and does not count toward the disinterested majority. |
+    | [Others, from signed annual statements] | | | | |
+  AMENDMENT_ORG_NOTES: |
+    ## HCF-specific issues for counsel
+
+    1. **Members conflict.** The filed Articles (Art. III) say "THE CORPORATION SHALL HAVE ONLY ONE CLASS OF MEMBERS", but HCF has never admitted members and every bylaws draft says it has none. This amendment changes Art. III to "no members". Counsel should confirm that, with no members ever admitted, the directors may adopt the amendment by a two-thirds vote, and which box to tick on the form.
+    2. **Purpose clause.** Art. II currently states a purpose without limiting it to Section 501(c)(3). Form 1023-EZ requires attesting that the organizing document limits purposes to 501(c)(3) purposes and does not empower substantial non-exempt activity.
+    3. **Dissolution clause.** Art. IV says "NONE". IRS Publication 557 lets some states' law supply the dissolution requirement, but adding the clause removes any doubt and costs nothing extra in the same filing.
+    4. **Timing.** File and have the amendment approved **before** submitting Form 1023-EZ (deadline for retroactive exemption: April 24, 2027). The annual reports for 2025 and 2026 should be filed first so the Corporation is in good standing.
+    5. **Signers.** President (Agnes Mate) and Clerk. If Jon has not yet been elected Clerk when this is filed, the Clerk on record (Balint Bene) signs.

@@ -1,27 +1,85 @@
-# Conflict of Interest Policy — [ORG NAME]
+# Conflict of Interest Policy — {{ORG_LEGAL_NAME}}
 
-*Adapted from the IRS sample policy in the Form 1023 instructions (Appendix A). Have counsel review.*
+> **Template.** Based on the IRS sample conflict of interest policy (Instructions for Form 1023, Appendix A), extended to cover family members, volunteers in management roles, and in-kind services from related businesses. Have counsel review.
 
-**Article I – Purpose.** To protect the corporation's interests when it contemplates a transaction or arrangement that might benefit the private interest of an officer or director, or result in an excess benefit transaction.
+## Article I — Purpose
 
-**Article II – Definitions.** *Interested Person*: any director, officer, or committee member with a direct or indirect Financial Interest. *Financial Interest*: ownership, investment, or compensation arrangement with the corporation or with any entity or individual with which the corporation has a transaction or arrangement, or potential ownership/compensation arrangement in such entity.
+The purpose of this policy is to protect the interests of {{ORG_LEGAL_NAME}} (the "Corporation") when it is considering a transaction or arrangement that might benefit the private interest of a director, officer or other interested person, or that might result in an excess benefit transaction. This policy supplements, and does not replace, any state or federal law governing conflicts of interest in nonprofit and charitable organizations.
 
-**Article III – Procedures.**
-1. Duty to disclose: the Interested Person must disclose the interest and all material facts to the board.
-2. After disclosure and discussion, the Interested Person leaves the meeting while the disinterested directors deliberate and vote.
-3. The board determines whether a more advantageous arrangement is reasonably available; if not, it decides by majority of disinterested directors whether the transaction is in the corporation's best interest, for its own benefit, and fair and reasonable.
-4. Violations: the board may take disciplinary and corrective action.
+## Article II — Definitions
 
-**Article IV – Records.** Minutes record the disclosure, the board's decision, names of persons present for deliberation, and the vote.
+1. **Interested Person.** Any director, officer, the Managing or Executive Director (whether paid or volunteer), or member of a committee with Board-delegated powers, who has a direct or indirect Financial Interest, as defined below.
+2. **Financial Interest.** A person has a Financial Interest if the person has, directly or indirectly, through business, investment or a **Family Member**:
+   1. an ownership or investment interest in any entity with which the Corporation has a transaction or arrangement;
+   2. a compensation arrangement with the Corporation or with any entity or individual with which the Corporation has a transaction or arrangement; or
+   3. a potential ownership or investment interest in, or compensation arrangement with, any entity or individual with which the Corporation is negotiating a transaction or arrangement.
 
-**Article V – Compensation.** A voting member who receives compensation from the corporation may not vote on matters pertaining to that compensation.
+   Compensation includes direct and indirect remuneration as well as gifts or favors that are not insubstantial. A transaction includes an **in-kind or pro bono arrangement** in which a related business provides goods or services to the Corporation and receives any benefit in return (for example credit, marketing or showcase rights, reimbursement, or ownership of assets such as domain names). A Financial Interest is not necessarily a conflict of interest; under Article III, a person with a Financial Interest has a conflict only if the Board decides that one exists.
+3. **Family Member.** A spouse or domestic partner, ancestor, sibling (and their spouse), child, grandchild or great-grandchild (and their spouses), or anyone sharing the person's household.
 
-**Article VI – Annual Statements.** Each director/officer signs annually that they received, read, understand and comply with this policy.
+## Article III — Procedures
 
-**Article VII – Periodic Reviews.** Reviews confirm compensation is reasonable and partnerships/arrangements further charitable purposes and do not cause private inurement.
+1. **Duty to disclose.** An Interested Person must disclose the existence of the Financial Interest and all material facts to the directors considering the proposed transaction or arrangement, as soon as the person becomes aware of it and in any case before the Board acts.
+2. **Deciding whether a conflict exists.** After disclosure and any discussion with the Interested Person, the Interested Person shall leave the meeting while the remaining Board members decide whether a conflict of interest exists.
+3. **Addressing the conflict.**
+   1. An Interested Person may make a presentation at the Board meeting, but after it shall leave the meeting during the discussion of, and the vote on, the transaction or arrangement.
+   2. The President, if appropriate, may appoint a disinterested person or committee to investigate alternatives.
+   3. After exercising due diligence, the Board shall determine whether the Corporation can obtain, with reasonable effort, a more advantageous transaction or arrangement from a person or entity that would not give rise to a conflict of interest.
+   4. If a more advantageous transaction is not reasonably possible in circumstances not producing a conflict, the Board shall determine by a **majority vote of the disinterested directors present** whether the transaction is in the Corporation's best interest, for its own benefit, and fair and reasonable. In conformity with that determination it shall decide whether to enter into the transaction.
+   5. When written consent is used instead of a meeting, the Interested Person's disclosure shall be attached to the consent, and the consent shall state that the approval is given by the disinterested directors. If an interested director must sign for the consent to be unanimous, that director signs only to acknowledge the action and the consent records that the director abstained.
+4. **Rebuttable presumption.** For any compensation arrangement or transaction with a disqualified person under Section 4958 of the Internal Revenue Code, the Board shall (a) approve it in advance by disinterested directors, (b) rely on appropriate comparability data, and (c) document the basis for its decision at the time it is made.
+5. **Violations.** If the Board has reasonable cause to believe a person has failed to disclose an actual or possible conflict, it shall inform the person and give the person an opportunity to explain. If, after hearing the response and making any further investigation warranted, the Board determines that the person failed to disclose, it shall take appropriate disciplinary and corrective action.
+
+## Article IV — Records of Proceedings
+
+The minutes of the Board and of any committee with Board-delegated powers (or the written consent) shall contain:
+
+1. the names of persons who disclosed or were otherwise found to have a Financial Interest, the nature of the interest, any action taken to determine whether a conflict was present, and the Board's decision; and
+2. the names of persons present for discussions and votes on the transaction, the content of the discussion including any alternatives and comparability data considered, and a record of any vote.
+
+## Article V — Compensation
+
+1. A voting director who receives compensation, directly or indirectly, from the Corporation for services is precluded from voting on matters pertaining to that compensation.
+2. A voting member of any committee whose jurisdiction includes compensation matters and who receives compensation, directly or indirectly, from the Corporation is precluded from voting on matters pertaining to that compensation.
+3. No voting director or committee member who receives compensation from the Corporation is prohibited from providing information to the Board or committee regarding compensation.
+
+## Article VI — Annual Statements
+
+Each director, officer, the Managing Director and each member of a committee with Board-delegated powers shall sign, on joining and each year at the annual meeting, a statement affirming that the person has received a copy of this policy, has read and understood it, has agreed to comply with it, and understands that the Corporation is charitable and, to keep its federal tax exemption, must engage primarily in activities that accomplish one or more of its tax-exempt purposes. The statement lists the person's current Financial Interests and affiliations that could give rise to a conflict.
+
+## Article VII — Periodic Reviews
+
+To ensure the Corporation operates consistently with its charitable purposes and does not engage in activities that could jeopardize its tax-exempt status, the Board shall review at least annually:
+
+1. whether compensation arrangements and benefits are reasonable, based on competent survey information, and the result of arm's-length bargaining;
+2. whether partnerships, joint ventures, and arrangements with management organizations or related businesses (including in-kind arrangements) conform to written policies, are properly recorded, reflect reasonable payments for goods and services, further charitable purposes and do not result in inurement, impermissible private benefit or an excess benefit transaction.
+
+The Board may use outside advisors for these reviews; doing so does not relieve the Board of its responsibility.
+
+## Article VIII — Adoption
+
+Adopted by the Board of Directors on {{ADOPTION_DATE}}.
+
+{{KNOWN_INTERESTS_SCHEDULE}}
 
 ---
-## Annual Disclosure Statement
-Name: ____ Role: ____ Year: ____
-I have read and comply with the policy. My financial interests/affiliations that could present a conflict: ____________
-Signature: ________ Date: ______
+
+## Annual Conflict of Interest Disclosure Statement
+
+**{{ORG_LEGAL_NAME}}** · Year: ________
+
+Name: ______________________________ Role(s): ______________________________
+
+1. I have received, read and understood the Conflict of Interest Policy, and I agree to comply with it.
+2. I understand the Corporation is charitable and, to keep its federal tax exemption, must engage primarily in activities that accomplish its tax-exempt purposes.
+3. My Financial Interests, affiliations and Family Member relationships that could present a conflict (entities I or a Family Member own, work for, are paid by, or serve as a director or officer of, that do or may do business with or receive benefits from the Corporation):
+
+   ________________________________________________________________
+
+   ________________________________________________________________
+
+   ☐ I have nothing to disclose.
+
+4. I am / am not (circle one) a Family Member of any other director, officer or the Managing Director. If so, who: ______________________
+
+Signature: ______________________________ Date: ______________

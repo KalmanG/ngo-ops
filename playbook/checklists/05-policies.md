@@ -7,7 +7,7 @@ IRS Form 990 Part VI asks about most of these. Templates in `../templates/`.
 - [ ] Document retention & destruction policy
 - [ ] Gift acceptance policy
 - [ ] Financial controls / expense approval policy (who can spend, dual approval thresholds)
-- [ ] Expense reimbursement policy
+- [ ] Expense reimbursement policy (accountable plan)
 - [ ] Executive / volunteer compensation policy (how comp is set; comparability data)
 - [ ] Privacy & data protection policy (donor data, participant data)
 - [ ] Code of conduct / anti-harassment (covers volunteers and interns)
