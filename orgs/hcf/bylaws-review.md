@@ -1,5 +1,7 @@
 # HCF bylaws — review notes (draft 09.19.2024)
 
+> **Done (Dec 2026):** all changes below are applied in [`governance/bylaws.md`](governance/bylaws.md); see [`governance/README.md`](governance/README.md) for the change list.
+
 Source: [HCF Draft Bylaws 09.19_2024](https://docs.google.com/document/d/17tZxO4WqerutjH6GOk8of-zmC936F4Q9NtMuEGbsdFA/edit). Not adopted yet.
 
 ## Changes to make before adoption

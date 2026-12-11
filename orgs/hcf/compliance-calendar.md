@@ -8,7 +8,7 @@ Filing guides with prefilled values: [`filings/`](filings/).
 | Target | Item | Guide | Status |
 |---|---|---|---|
 | **ASAP (by 2026-12-18)** | MA SOC annual reports **2025 and 2026** ($15 each + online fee) | [01](filings/01-ma-annual-reports-2025-2026.md) | ❌ overdue (CorpSearch 2026-12-11) |
-| 2027-01-15 | Board written consent: bylaws, officers/directors, policies, agreements, authorize filings | [consent](written-consent-draft.md) | draft |
+| 2027-01-15 | Board written consent: bylaws, officers/directors, policies, agreements, authorize filings | [consent](governance/written-consent.md) | draft |
 | 2027-01-31 | Certificate of Change of Directors/Officers; Articles of Amendment (501(c)(3) clauses) | [01](filings/01-ma-annual-reports-2025-2026.md) | after consent |
 | 2027-02-15 | MA AG registration: $100 + Form PC FY2026 ($35) | [03](filings/03-ma-ag-charity-registration.md) | not registered |
 | 2027-03-15 | Submit Form 1023-EZ ($275) | [02](filings/02-form-1023-ez-worksheet.md) | blocked on amendment + consent |

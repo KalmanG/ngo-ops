@@ -1,5 +1,7 @@
 # 06 · Finance & bookkeeping
 
+> Full step-by-step guide, policy and templates: [`playbook/finance/`](../finance/README.md).
+
 - [ ] Bank account in org name with EIN; two signers; online access shared with Treasurer
 - [ ] Accounting system (QuickBooks Online / Aplos) with nonprofit chart of accounts
 - [ ] Separate tracking for restricted vs unrestricted funds
