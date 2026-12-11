@@ -8,7 +8,9 @@ Source: [HCF Draft Bylaws 09.19_2024](https://docs.google.com/document/d/17tZxO4
    - **Two-year terms**, staggered in two classes:
      - Class A (2 directors): initial term ends at the **2027 annual meeting** (i.e. up now), then 2-year terms.
      - Class B (2 directors): initial term ends at the **2028 annual meeting** (2 years), then 2-year terms.
-   - Keep the consecutive-years cap (suggest 6 consecutive years = three 2-year terms).
+   - **Holdover:** each director serves until a successor is elected, so nobody drops off if a vote is missed.
+   - **No term limits:** remove the 9-consecutive-year cap; directors may be re-elected without limit.
+   - Re-election is a standing item at each April annual meeting (see `playbook/checklists/04-governance-board.md`).
 2. **Officers (Art. V §1)** require a Vice-President. Either elect one or make VP optional ("may include a Vice-President").
 3. **Director qualifications (Art. IV §3)** list "environmental science, climate policy, renewable energy" — carried over from another org's bylaws. Replace with public health, health communications, research, technology, law, finance, fundraising.
 4. **"Restated" Articles/By-laws** wording throughout — HCF has original Articles only. Change to "Articles of Organization" / "By-laws".

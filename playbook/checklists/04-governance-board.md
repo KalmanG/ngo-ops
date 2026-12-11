@@ -12,3 +12,11 @@
 - [ ] Board orientation packet (mission, bylaws, budget, policies, last minutes)
 - [ ] Advisory council (non-fiduciary) defined separately from the board
 - [ ] Succession: who signs when an officer leaves
+
+## Annual meeting checklist
+- [ ] Re-elect (or replace) directors whose terms end this year; record the vote
+- [ ] Elect officers for the coming year
+- [ ] Collect signed COI disclosures from every director/officer
+- [ ] Approve next FY budget (or schedule before FY start)
+- [ ] Review compliance calendar: annual report, 990, AG Form PC, insurance renewal
+- [ ] File Certificate of Change with the state if any director/officer changed
