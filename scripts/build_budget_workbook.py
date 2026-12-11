@@ -55,10 +55,10 @@ PROFILES = {
    ("fee_soc_ar", "MA SOC nonprofit annual report fee (each)", 15, MONEY, "5950", "sec.state.ma.us fee schedule ($15, c.180). 2025 and 2026 reports are both unfiled."),
    ("soc_ar_count", "Late annual reports to file now", 2, "0", "", "2025 + 2026. Next regular report is due Nov 2027 (FY28)."),
    ("fee_amend", "MA Articles of Amendment fee", 15, MONEY, "5950", "Adds 501(c)(3) purpose + dissolution clauses (confirm with counsel)."),
-   ("fee_ag_init", "MA AG charity initial registration fee", 100, MONEY, "5950", "Form PC instructions: $100 initial registration fee."),
+   ("fee_ag_init", "MA AG charity initial registration fee", 100, MONEY, "5950", "Form PC instructions: $100. Every MA-organized charity must register (c.12 §8E), so register now, not only after revenue passes $5k."),
    ("fee_pc", "MA AG Form PC annual filing fee (revenue < $100k)", 35, MONEY, "5950", "Form PC instructions fee table."),
-   ("ins_do", "D&O insurance premium (annual)", 750, MONEY, "5930", "Placeholder; get 2–3 quotes. Often bundled with general liability."),
-   ("ins_gl", "General liability insurance (annual)", 400, MONEY, "5930", "Placeholder; needed before the in-person event. May be cheaper bundled with D&O."),
+   ("ins_do", "D&O (+EPL) insurance premium (annual)", 1000, MONEY, "5930", "Placeholder. Insurance review (orgs/hcf/insurance.md) recommends $1M D&O/EPL now via an independent MA broker; D&O + GL about $1,300–2,200/yr; board premium cap up to $2,500."),
+   ("ins_gl", "General liability insurance (annual)", 500, MONEY, "5930", "Placeholder; needed before the in-person event. May be cheaper bundled with D&O."),
    ("ins_vol", "Volunteer/intern accident insurance (annual)", 150, MONEY, "5930", "Placeholder; interns and volunteers are unpaid."),
    ("sw_month", "Accounting software per month (from Feb 2027)", 30, MONEY, "5800", "Placeholder for QuickBooks Online or Aplos. Nonprofit discounts (e.g. TechSoup) usually need the determination letter."),
    ("proc_pct", "Online payment processing fee (% of online gifts)", 0.03, PCT, "5410", "Typical card fees ~2.2–3%; some platforms are fee-free with optional donor tips."),
@@ -70,11 +70,11 @@ PROFILES = {
    ("ssw_cost", "Student Sleep Week program costs (Apr 2027)", 250, MONEY, "5110", "Placeholder; confirm timing."),
    ("event_cost", "In-person event costs (Mar 2027)", 300, MONEY, "5400", "Venue/materials."),
    ("contingency_pct", "Contingency (% of cash expenses)", 0.10, PCT, "5990", ""),
-   ("domain_reimb", "Domain/hosting cost reimbursement to Viv (related party)", 0, MONEY, "5810", "Viv agreement §6: domains transfer to HCF when HCF reimburses Viv's costs. $0 until the amount is set. Any payment needs approval by disinterested directors at or below cost."),
-   ("viv_hours", "Viv Web Solutions donated dev/support hours per month", 8, "0", "4171", "Placeholder: Viv to supply actual hours from its time records."),
+   ("domain_reimb", "Domain registration fees reimbursed to Viv at cost (related party)", 40, MONEY, "5810", "Revised Viv agreement §6.3: HCF reimburses documented registration/renewal fees at cost, not a condition of transfer; Viv may instead donate them. Placeholder ~$20/domain × 2. Approved by a disinterested signer."),
+   ("viv_hours", "Viv Web Solutions donated dev/support hours per month", 8, "0", "4171", "Placeholder. Viv agreement §10 requires an annual statement (hours × standard rate) within 30 days of June 30; ask for monthly summaries so the books stay current."),
    ("viv_rate", "Fair value hourly rate for web dev (Viv's standard rate to unrelated clients)", 100, MONEY, "4171", "Placeholder: use Viv's published or invoiced rate to unrelated clients, documented."),
    ("viv_prog_share", "Share of Viv services for program websites", 0.8, PCT, "", "SleepLiteracy + Sleep Awareness Month sites = program; HCF org site/admin = management."),
-   ("viv_hosting", "Viv donated hosting + domains per month (both sites)", 40, MONEY, "4172", "Placeholder: fair value of equivalent hosting plan + domain registrations."),
+   ("viv_hosting", "Viv donated hosting per month (both sites)", 40, MONEY, "4172", "Placeholder: fair value of an equivalent managed hosting plan. Viv's annual in-kind statement (agreement §10) gives the actual figure."),
    ("probono_legal", "Pro bono legal services (fair value)", 0, MONEY, "4171", "Record if Lawyers Clearinghouse or similar reviews the Articles amendment; use attorney's normal rate."),
   ],
   # line specs: (label, account, function, type, {month_idx: formula using {key}} or callable)
@@ -139,7 +139,7 @@ def default_lines(profile):
     R.append(("MA annual reports (late 2025 + 2026)" if hcf else "State annual report(s)", "5950", "Management & General", "Expense-Cash", {JAN: "{fee_soc_ar}*{soc_ar_count}"}))
     R.append(("MA Articles of Amendment", "5950", "Management & General", "Expense-Cash", {JAN: "{fee_amend}"}))
     R.append(("IRS Form 1023-EZ user fee", "5950", "Management & General", "Expense-Cash", {FEB: "{fee_1023}"}))
-    R.append(("MA AG registration + Form PC", "5950", "Management & General", "Expense-Cash", {MAR: "{fee_ag_init}+{fee_pc}"}))
+    R.append(("MA AG registration + Form PC", "5950", "Management & General", "Expense-Cash", {JAN: "{fee_ag_init}+{fee_pc}"}))
     R.append(("SECTION", "EXPENSES — cash: insurance & admin"))
     R.append(("D&O insurance", "5930", "Management & General", "Expense-Cash", {FEB: "{ins_do}"}))
     R.append(("General liability insurance", "5930", "Management & General", "Expense-Cash", {MAR: "{ins_gl}"}))
@@ -147,7 +147,7 @@ def default_lines(profile):
     R.append(("Accounting software", "5800", "Management & General", "Expense-Cash", {m: "{sw_month}" for m in SPRING}))
     R.append(("Postage, printing, acknowledgments", "5520", "Management & General", "Expense-Cash", {m: "{postage_month}" for m in SPRING}))
     R.append(("Online payment processing fees", "5410", "Fundraising", "Expense-Cash", "PROC"))
-    R.append(("Domain reimbursement to related party", "5810", "Program", "Expense-Cash", {JUN: "{domain_reimb}"}))
+    R.append(("Domain fees reimbursed at cost to related party", "5810", "Program", "Expense-Cash", {FEB: "{domain_reimb}"}))
     R.append(("SECTION", "EXPENSES — cash: governance"))
     R.append(("Board meeting incidentals", "5970", "Management & General", "Expense-Cash", {JAN: "{mtg_cost}", APR: "{mtg_cost}", JUN: "{mtg_cost}"}))
     R.append(("SECTION", "EXPENSES — cash: programs & fundraising"))
@@ -160,7 +160,7 @@ def default_lines(profile):
     R.append(("SECTION", "IN-KIND (non-cash) — recorded as both revenue and expense, net $0"))
     R.append((n("Donated web dev/support — Viv (program sites)", "Donated professional services (program)"), "4171", "Program", "Expense-InKind", {m: "{viv_hours}*{viv_rate}*{viv_prog_share}" for m in range(12)}))
     R.append((n("Donated web dev/support — Viv (org site/admin)", "Donated professional services (admin)"), "4171", "Management & General", "Expense-InKind", {m: "{viv_hours}*{viv_rate}*(1-{viv_prog_share})" for m in range(12)}))
-    R.append((n("Donated hosting + domains — Viv", "Donated hosting/software/facilities"), "4172", "Program", "Expense-InKind", {m: "{viv_hosting}" for m in range(12)}))
+    R.append((n("Donated hosting — Viv", "Donated hosting/software/facilities"), "4172", "Program", "Expense-InKind", {m: "{viv_hosting}" for m in range(12)}))
     R.append(("Pro bono legal services", "4171", "Management & General", "Expense-InKind", {MAR: "{probono_legal}"}))
     R.append(("TOTAL", "Total in-kind expenses", "Expense-InKind"))
     R.append(("INKIND_REV", "In-kind contributions (revenue, 4170)", "Revenue-InKind"))
@@ -351,7 +351,7 @@ def build(profile, out):
       ("Cash never goes negative", f"=B{low}", f'=IF(B{low}>=0,"OK","FIX: raise seed gifts or delay spending")', "The organization cannot spend money it does not have; the board seed gift must cover early filings and insurance."),
       ("Form 1023-EZ: projected annual gross receipts ≤ $50,000", f"={cash_rev_cell}", f'=IF({cash_rev_cell}<=50000,"OK — eligible","Over: use full Form 1023")', "Cash receipts only; donated services are excluded from gross receipts."),
       ("Form 990-N: gross receipts normally ≤ $50,000", f"={cash_rev_cell}", f'=IF({cash_rev_cell}<=50000,"OK — 990-N","File 990-EZ/990")', "Annual IRS filing, due the 15th day of the 5th month after year end."),
-      ("MA AG: revenue over $5,000 ends the small-charity solicitation exemption", f"={cash_rev_cell}", f'=IF({cash_rev_cell}>5000,"REGISTER with AG before soliciting past $5k","Exemption may apply")', "Register (initial fee + Form PC) before revenue crosses the threshold."),
+      ("MA AG charity registration (budgeted in January)", f"={cash_rev_cell}", '="Register now"', "MA AG says every charity organized in MA must register (c.12 §8E); the $5,000 rule is only a solicitation exemption. Initial fee $100 + Form PC $35 (revenue < $100k)."),
       ("Related-party share of all revenue (in-kind from Viv)" if profile == "hcf" else "Related-party share of all revenue", f"=IF({tot_rev_cell}=0,0,{ik_cell}/{tot_rev_cell})", '=IF(B{r}>0.5,"Disclose prominently; diversify support","OK")', "Related-party in-kind must be approved by disinterested directors under the COI policy and disclosed (Form 990 Sch. L if filing 990/990-EZ)."),
       ("Program share of total expenses", f"=IF($D${te}=0,0,D{f0}/$D${te})", '=IF(B{r}>=0.65,"OK — ≥65%","Below common 65% benchmark")', "Watchdogs and funders look at program vs overhead."),
     ]
@@ -432,9 +432,9 @@ def build(profile, out):
          ("Revenue mismatch", "Assumptions said $12,000 gross receipts; the budget tab totalled $11,500. v2 uses one set of inputs feeding every tab."),
          ("Grants before determination", "The draft booked $2,000 of grants in Nov 2026. Most funders need the IRS determination letter. v2 budgets one $2,500 grant in May 2027, after the 1023-EZ is filed (determinations usually take weeks, not months). Replace with confirmed awards only."),
          ("Missing in-kind", "Viv Web Solutions' donated development and hosting showed as '-' with no value. Donated services that need specialized skills must be recorded at fair value as both revenue and expense (ASC 958-605), presented separately (ASU 2020-07). v2 adds them in green, and an In-Kind Log tab."),
-         ("Related party", "Viv is owned by the Managing Director. v2 flags all Viv lines, adds a $0 placeholder for the domain reimbursement in the Viv agreement, and requires approval by disinterested directors with the Managing Director recused."),
-         ("Missing compliance costs", "Added: late MA annual reports for 2025 and 2026 ($15 each), Articles of Amendment ($15), MA AG initial registration ($100) on top of the Form PC fee ($35). The draft had one $18 annual report."),
-         ("Missing insurance", "Added general liability (needed for the in-person event) and volunteer/intern accident cover next to D&O. All three are placeholders until quotes arrive."),
+         ("Related party", "Viv is owned by the Managing Director. v2 flags all Viv lines and budgets $40 for reimbursing domain registration fees at cost under the revised Viv agreement §6.3 (the old draft held the domains until an unset reimbursement). Approval by disinterested directors, Managing Director recused."),
+         ("Missing compliance costs", "Added: late MA annual reports for 2025 and 2026 ($15 each), Articles of Amendment ($15), MA AG initial registration ($100) plus Form PC ($35), now in January because every MA charity must register. The draft had one $18 annual report."),
+         ("Missing insurance", "D&O raised to $1,000 (D&O/EPL per the insurance review) and added general liability ($500, before the in-person event) and volunteer/intern accident cover ($150). Placeholders until broker quotes; total stays under the suggested $2,500 premium cap."),
          ("Processing fees & acknowledgments", "Added card processing fees on online gifts and postage/printing for donor acknowledgment letters."),
          ("Functional expenses", "Every line now has a function (Program / Management & General / Fundraising), which Form 990 and funders ask for. Summary shows program share."),
          ("Cash flow", "Added a running cash balance. Early filings and insurance come before outside revenue, so the board seed gift is what keeps cash above zero."),

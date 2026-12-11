@@ -9,7 +9,7 @@ Generic version: [`playbook/finance/finance-setup-checklist.md`](../../../playbo
 - [ ] Adopt financial controls policy ([template](../../../playbook/finance/financial-controls-policy.md)) — suggested limits: $500 single approval, $100 pre-approval for reimbursements
 - [ ] Banking resolution ([template](../../../playbook/finance/banking-resolution.md)): signers **Agnes (President) + Treasurer**. Kalman gets view-only access and can prepare payments, but does not approve any payment, and never one to Viv
 - [ ] Approve FY27 budget v2 (Kalman recused on the Viv in-kind lines)
-- [ ] Approve Viv in-kind agreement and Kalman's volunteer agreement (Kalman recused); fill in the §6 reimbursement amount or state $0 for now
+- [ ] Approve the revised Viv in-kind agreement and Kalman's volunteer agreement ([contracts](../contracts/README.md), Kalman recused); name the Treasurer as HCF liaison for the Viv agreement
 
 ## 2. Open the bank account (target: January 2027)
 Bring:
@@ -36,10 +36,11 @@ Pick a bank with: no fee for nonprofits, separate logins, dual approval for paym
 - [ ] Donation page connected to the HCF account only (not Viv's or anyone personal)
 - [ ] Wording until the determination arrives: "HCF has applied for recognition as a 501(c)(3); if granted, gifts are deductible retroactive to Jan 24, 2025." File the 1023-EZ before 2027-04-24 so this holds
 - [ ] Acknowledgment letter template ($250+), donor sheet
-- [ ] Register with the MA AG (Form PC + initial registration) before revenue passes $5,000 — the budget gets there in March 2027
+- [ ] Register with the MA AG now (initial registration $100 + Form PC $35; see [filings](../filings/)). Every MA-organized charity must register; the $5,000 rule only exempts small orgs from solicitation registration
 
 ## 5. In-kind tracking (start now)
-- [ ] Viv sends a monthly hours/tasks summary for HCF work, starting with Jul–Dec 2026 from its time records
+- [ ] Viv sends a monthly hours/tasks summary for HCF work, starting with Jul–Dec 2026 from its time records (the agreement only requires an annual statement within 30 days of June 30; monthly keeps the books current)
+- [ ] Domain renewal fees: Viv sends receipts, Treasurer reimburses at cost (agreement §6.3), or Viv donates them and they go in the In-Kind Log
 - [ ] Treasurer logs it in the In-Kind Log tab of the budget Sheet; "Related party = Yes"
 - [ ] Interns/volunteers log hours on the Volunteer Hours tab (not booked as revenue)
 - [ ] Annual thank-you letter to Viv describing services, no dollar value
