@@ -18,7 +18,7 @@ Bring:
 - [ ] Adopted bylaws + signed written consent (banking resolution, officers)
 - [ ] Clerk-certified officer list
 - [ ] Photo ID for Agnes and the Treasurer
-- [ ] Opening deposit: board seed gifts ($750 × 4 suggested)
+- [ ] Opening deposit: Agnes's seed gift (amount TBD; about $2,700+ keeps the FY27 plan cash-positive)
 
 Note: the state record still lists Roxana Osvart as Treasurer and sole director. Banks often check the Secretary of the Commonwealth record, so **file the Certificate of Change and the two late annual reports first**, or bring the consent showing the new slate.
 

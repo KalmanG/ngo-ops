@@ -45,8 +45,8 @@ PROFILES = {
   "assumptions": [
    # key, label, value, fmt, account, note
    ("start_cash", "Opening cash balance (bank account not yet open)", 0, MONEY, "1000", "No bank account as of Dec 2026, so FY27 starts at $0."),
-   ("board_gift", "Board giving per director (Jan 2027 seed gift)", 750, MONEY, "4110", "Placeholder. Seeds the account so filing fees and insurance can be paid before outside revenue arrives. 100% board giving also helps grant applications."),
-   ("directors", "Number of directors", 4, "0", "", "Per board design: 4 directors, staggered 2-year terms."),
+   ("seed_gift", "Seed gift from Agnes (Jan 2027) — amount TBD", 3000, MONEY, "4110", "Placeholder. Kalman (2026-12-11): Agnes will likely give the seed gift. It pays filing fees and insurance before outside revenue arrives. Summary tab shows the minimum seed this plan needs to keep cash above $0."),
+   ("other_board", "Other directors' giving (total, Feb 2027)", 0, MONEY, "4110", "Optional. Funders often ask whether 100% of the board gives; any amount counts."),
    ("indiv_month", "Individual donations per month (Feb–Jun 2027)", 200, MONEY, "4100", "Placeholder: small online/recurring gifts once a donation page is live."),
    ("sam_appeal", "Sleep Awareness Month appeal (Feb–Mar 2027)", 1500, MONEY, "4100", "Placeholder; split 1/3 Feb, 2/3 Mar."),
    ("grant", "Foundation grant (May 2027)", 2500, MONEY, "4130", "Placeholder from the Sleep Possible grants pipeline. Most funders need the IRS determination letter first, so nothing is budgeted before May. Replace with confirmed awards only."),
@@ -94,14 +94,14 @@ PROFILES = {
   "inkind_examples": [],
  },
 }
-_generic_keep = {"fee_1023", "fee_soc_ar", "fee_amend", "fee_ag_init", "fee_pc", "proc_pct", "online_share", "contingency_pct", "viv_prog_share", "directors", "soc_ar_count"}
+_generic_keep = {"fee_1023", "fee_soc_ar", "fee_amend", "fee_ag_init", "fee_pc", "proc_pct", "online_share", "contingency_pct", "viv_prog_share", "soc_ar_count"}
 _rename = {
  "viv_hours": "Related-party donated professional service hours per month",
  "viv_rate": "Fair value hourly rate for donated professional services",
  "viv_prog_share": "Share of donated services used for programs",
  "viv_hosting": "Donated hosting/software/facilities per month (fair value)",
  "domain_reimb": "Cash reimbursement to related party (needs disinterested approval)",
- "sam_cost": "Flagship program costs", "sam_appeal": "Campaign appeal revenue",
+ "seed_gift": "Seed gift from a founder/board member", "sam_cost": "Flagship program costs", "sam_appeal": "Campaign appeal revenue",
  "content_month": "Website content/production per month", "ssw_cost": "Second program costs",
 }
 PROFILES["template"]["assumptions"] = [
@@ -129,7 +129,8 @@ def default_lines(profile):
     n = lambda a, b: a if hcf else b
     R = []  # (section header) or (label, acct, function, type, {m: expr})
     R.append(("SECTION", "REVENUE — cash"))
-    R.append((n("Board giving (seed gifts)", "Board giving"), "4110", "", "Revenue-Cash", {JAN: "{board_gift}*{directors}"}))
+    R.append((n("Seed gift — Agnes", "Seed gift (founder/board member)"), "4110", "", "Revenue-Cash", {JAN: "{seed_gift}"}))
+    R.append(("Other board giving", "4110", "", "Revenue-Cash", {FEB: "{other_board}"}))
     R.append(("Individual donations", "4100", "", "Revenue-Cash", {m: "{indiv_month}" for m in SPRING}))
     R.append((n("Sleep Awareness Month appeal", "Campaign appeal"), "4100", "", "Revenue-Cash", {FEB: "{sam_appeal}/3", MAR: "{sam_appeal}*2/3"}))
     R.append(("Foundation grants", "4130", "", "Revenue-Cash", {MAY: "{grant}"}))
@@ -307,7 +308,7 @@ def build(profile, out):
         for i, h in enumerate(labels, 1):
             c = M.cell(row=r, column=i, value=h); c.font = WHITE_B; c.fill = HEAD
     head(4, ["Revenue", "FY total", "% of total"])
-    rev_items = [("Board giving", "4110"), ("Individual donations & appeals", "4100"), ("Foundation grants", "4130"), ("Event revenue", "4260")]
+    rev_items = [("Seed gift & board giving", "4110"), ("Individual donations & appeals", "4100"), ("Foundation grants", "4130"), ("Event revenue", "4260")]
     r = 5
     first = r
     for label, acct in rev_items:
@@ -344,11 +345,12 @@ def build(profile, out):
     head(r, ["Bottom line", "FY total"]); r += 1
     M.cell(row=r, column=1, value="Net cash surplus / (deficit)"); M.cell(row=r, column=2, value=f"=Budget!Q{netr}").number_format = MONEY; r += 1
     M.cell(row=r, column=1, value="Ending cash, June 30"); M.cell(row=r, column=2, value=f"=Budget!P{cashrow}").number_format = MONEY; r += 1
-    M.cell(row=r, column=1, value="Lowest month-end cash balance"); M.cell(row=r, column=2, value=f"=MIN(Budget!E{cashrow}:P{cashrow})").number_format = MONEY; low = r; r += 1
+    M.cell(row=r, column=1, value="Lowest month-end cash balance (from the seed month on)"); M.cell(row=r, column=2, value=f"=MIN(Budget!K{cashrow}:P{cashrow})").number_format = MONEY; low = r; r += 1
+    M.cell(row=r, column=1, value="Minimum seed gift this plan needs (cash stays ≥ $0)"); M.cell(row=r, column=2, value=f"=MAX(0,{ref['seed_gift']}-B{low})").number_format = MONEY; r += 1
     M.cell(row=r, column=1, value="Months of cash expenses held at year end"); M.cell(row=r, column=2, value=f"=IF(Budget!Q{ec}=0,0,Budget!P{cashrow}/(Budget!Q{ec}/12))").number_format = "0.0"; r += 2
     head(r, ["Checks", "Value", "Result", "Why it matters"]); r += 1
     checks = [
-      ("Cash never goes negative", f"=B{low}", f'=IF(B{low}>=0,"OK","FIX: raise seed gifts or delay spending")', "The organization cannot spend money it does not have; the board seed gift must cover early filings and insurance."),
+      ("Cash never goes negative", f"=B{low}", f'=IF(B{low}>=0,"OK","FIX: raise the seed gift or delay spending")', "The organization cannot spend money it does not have; the seed gift must cover early filings and insurance."),
       ("Form 1023-EZ: projected annual gross receipts ≤ $50,000", f"={cash_rev_cell}", f'=IF({cash_rev_cell}<=50000,"OK — eligible","Over: use full Form 1023")', "Cash receipts only; donated services are excluded from gross receipts."),
       ("Form 990-N: gross receipts normally ≤ $50,000", f"={cash_rev_cell}", f'=IF({cash_rev_cell}<=50000,"OK — 990-N","File 990-EZ/990")', "Annual IRS filing, due the 15th day of the 5th month after year end."),
       ("MA AG charity registration (budgeted in January)", f"={cash_rev_cell}", '="Register now"', "MA AG says every charity organized in MA must register (c.12 §8E); the $5,000 rule is only a solicitation exemption. Initial fee $100 + Form PC $35 (revenue < $100k)."),
@@ -437,10 +439,10 @@ def build(profile, out):
          ("Missing insurance", "D&O raised to $1,000 (D&O/EPL per the insurance review) and added general liability ($500, before the in-person event) and volunteer/intern accident cover ($150). Placeholders until broker quotes; total stays under the suggested $2,500 premium cap."),
          ("Processing fees & acknowledgments", "Added card processing fees on online gifts and postage/printing for donor acknowledgment letters."),
          ("Functional expenses", "Every line now has a function (Program / Management & General / Fundraising), which Form 990 and funders ask for. Summary shows program share."),
-         ("Cash flow", "Added a running cash balance. Early filings and insurance come before outside revenue, so the board seed gift is what keeps cash above zero."),
+         ("Cash flow", "Added a running cash balance. Early filings and insurance come before outside revenue, so the January seed gift (expected from Agnes) is what keeps cash above zero. The Summary shows the minimum seed needed."),
          ("Contingency", "Changed from a flat $25/month to 10% of cash expenses."),
          ("Chart of accounts", "Trimmed the 80-account list (payroll, depreciation, rent etc. not needed yet) and split in-kind into 4171 services / 4172 facilities & hosting / 4173 goods."),
-         ("Still to confirm", "Viv hours and standard rate; insurance quotes; Sleep Awareness Month and Student Sleep Week months; board giving amount; whether Google Workspace is in HCF's name."),
+         ("Still to confirm", "Viv hours and standard rate; insurance quotes; Sleep Awareness Month and Student Sleep Week months; amount of Agnes's seed gift; whether Google Workspace is in HCF's name."),
         ]
         for i, (k, v) in enumerate(notes, start=3):
             Rn.cell(row=i, column=1, value=k).font = B

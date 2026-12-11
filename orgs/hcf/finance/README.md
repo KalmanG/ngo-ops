@@ -1,13 +1,13 @@
 # HCF finance — FY27 budget (board draft v2)
 
-**Google Sheet:** [HCF FY27 Operating Budget v2 (board draft)](https://docs.google.com/spreadsheets/d/1s72QTVbXFLwLBkLhwI-DzZc4elGFcD0Q3NSWAdnNeQ0/edit) · offline copy: [`HCF_FY27_Operating_Budget_v2.xlsx`](HCF_FY27_Operating_Budget_v2.xlsx) · replaces the July 2026 draft [HCF_Year1_Operating_Budget](https://docs.google.com/spreadsheets/d/1dC5wJeK_ctrTjJ3wvrLApfc0ol3rwD0mhCrALbEmKHw/edit)
+**Google Sheet:** [HCF FY27 Operating Budget v2 (board draft)](https://docs.google.com/spreadsheets/d/1KLo1U1ggf7b728knd8GctkBNHykOSjP3hC-jchHwFyg/edit) · offline copy: [`HCF_FY27_Operating_Budget_v2.xlsx`](HCF_FY27_Operating_Budget_v2.xlsx) · replaces the July 2026 draft [HCF_Year1_Operating_Budget](https://docs.google.com/spreadsheets/d/1dC5wJeK_ctrTjJ3wvrLApfc0ol3rwD0mhCrALbEmKHw/edit)
 
 Fiscal year July 1, 2026 – June 30, 2027. All numbers are placeholders until the items under "To confirm" are settled.
 
 ## At a glance
 | | FY27 |
 |---|---|
-| Cash revenue | **$8,500** (board seed gifts $3,000 · donations & appeal $2,500 · one grant $2,500 · event $500) |
+| Cash revenue | **$8,500** (seed gift from Agnes, $3,000 placeholder · donations & appeal $2,500 · one grant $2,500 · event $500) |
 | Cash expenses | **$5,627** (program $2,390 · management $2,892 · fundraising $345, incl. 10% contingency) |
 | Net cash surplus | **$2,874** (≈ 6 months of cash expenses in reserve at June 30) |
 | Lowest month-end cash | ≈ $316 (April), never negative — thin, so hold spending until the May grant if a gift slips |
@@ -29,7 +29,8 @@ Compliance checks in the Summary tab: 1023-EZ eligible (cash receipts ≤ $50k; 
 ## To confirm before the board votes
 - [ ] Viv's actual hours per month (8 assumed) and its standard rate to unrelated clients ($100/h assumed), with Jul–Dec 2026 hours from Viv's time records (the agreement's §10 annual statement will give the final figure)
 - [ ] Fair value of the hosting + domains for both sites ($40/month assumed)
-- [ ] Board giving: $750 per director × 4 seeds the account in January. If that's too high, $500 each works only if Student Sleep Week moves after the May grant
+- [ ] Amount of Agnes's January seed gift. This plan needs at least **about $2,700** to keep cash above $0 (the Summary tab recalculates this). With a smaller gift, hold Sleep Awareness Month spending ($1,500 in March) until the appeal money is in, or move it after the May grant
+- [ ] Optional gifts from other directors (Assumptions tab, $0 now). Funders often ask whether 100% of the board gives
 - [ ] Broker quotes for D&O/EPL, general liability, accident (placeholders $1,000 / $500 / $150)
 - [ ] Months for Sleep Awareness Month (Mar assumed) and Student Sleep Week (Apr assumed)
 - [ ] Whether any FY25/FY26 costs were paid personally and should be reimbursed or recorded as donations
