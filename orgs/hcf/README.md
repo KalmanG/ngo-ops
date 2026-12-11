@@ -11,7 +11,7 @@ _Last mapped: 2026-12-11, from the HCF Google Drive folders (see [`sources.md`](
 | EIN | Obtained Jan 2025 (CP 575 in HCF Drive) |
 | Fiscal year end | June 30 |
 | IRS status | **Not yet recognized** — Form 1023-EZ not filed |
-| MA AG charity registration | Not registered (relying on small-org exemption) |
+| MA AG charity registration | Not registered; registration recommended now (see `filings/03-ma-ag-charity-registration.md`) |
 | Programs | Sleep Awareness Month, SleepLiteracy.org, Open Health Communications, Student Sleep Week, internship cohorts |
 
 ## Bottom line

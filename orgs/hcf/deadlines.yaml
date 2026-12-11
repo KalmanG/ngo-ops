@@ -1,0 +1,47 @@
+# HCF compliance deadlines. Regenerate the calendar file with:
+#   python3 scripts/make_ics.py orgs/hcf/deadlines.yaml -o orgs/hcf/compliance.ics
+org: hcf
+name: Health Culture Foundation
+deadlines:
+  - date: 2026-12-18
+    title: "OVERDUE: file MA annual reports 2025 + 2026"
+    details: "See orgs/hcf/filings/01-ma-annual-reports-2025-2026.md. Two missed years risk charter revocation (c.180 26A)."
+    remind_days: [2]
+  - date: 2027-01-15
+    title: "Board written consent signed (bylaws, officers, policies, filings)"
+    details: "orgs/hcf/written-consent-draft.md"
+    remind_days: [7]
+  - date: 2027-01-31
+    title: "File Certificate of Change of Directors/Officers + Articles of Amendment (MA SOC)"
+    details: "After the board consent. Amendment adds 501(c)(3) purpose + dissolution clauses."
+    remind_days: [7]
+  - date: 2027-02-15
+    title: "Register with MA AG (Form PC FY2026, $100 + $35)"
+    details: "orgs/hcf/filings/03-ma-ag-charity-registration.md"
+    remind_days: [7]
+  - date: 2027-03-15
+    title: "Target: submit Form 1023-EZ ($275)"
+    details: "orgs/hcf/filings/02-form-1023-ez-worksheet.md"
+    remind_days: [14, 3]
+  - date: 2027-04-24
+    title: "HARD DEADLINE: Form 1023-EZ for retroactive exemption"
+    details: "27 months after formation (Jan 2025). After this, exemption starts at filing date."
+    remind_days: [30, 14, 7]
+  - date: 2027-04-30
+    title: "File back 990-N for FY2025 and FY2026"
+    details: "After 1023-EZ submitted: officer calls IRS 877-829-5500, then files 990-N. orgs/hcf/filings/04-irs-annual-returns-and-ma-dor.md"
+    remind_days: [7]
+  - date: 2027-11-01
+    title: "MA SOC annual report ($15)"
+    details: "playbook/filings/ma-annual-report.md"
+    remind_days: [30, 7]
+    yearly: true
+  - date: 2027-11-15
+    title: "IRS 990-N + MA AG Form PC (FYE June 30)"
+    details: "playbook/filings/irs-annual-returns.md and ma-ag-registration.md"
+    remind_days: [30, 7]
+    yearly: true
+  - date: 2027-07-15
+    title: "Board: approve FY budget, sign COI disclosures"
+    remind_days: [14]
+    yearly: true

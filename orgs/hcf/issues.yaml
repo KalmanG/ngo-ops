@@ -51,10 +51,22 @@ issues:
   - title: "File overdue MA annual reports (2025 and 2026)"
     labels: [ws:state, needs:filing, priority:now]
     milestone: "M1 Board action"
-    body: CorpSearch filing history (2026-12-11) shows only the Articles. Two missed years risk involuntary dissolution under c.180 §26A. File online at the Corporations Division (~$15 + e-fee each).
-  - title: "Ask CPA about Form 990-N for FYE 6/2025 and 6/2026"
-    labels: [ws:irs, needs:decision]
-    milestone: "M2 Filings & setup"
+    body: |
+      CorpSearch filing history (2026-12-11) shows only the Articles. Two missed years: default notice, then charter revocation if not filed within 90 days (c.180 §26A). Guide + prefilled values: orgs/hcf/filings/01-ma-annual-reports-2025-2026.md ($15 each + ~$3.50 online).
+      - [ ] Agnes authorizes filing as signing officer
+      - [ ] Roxana's current address confirmed
+      - [ ] 2025 report filed (officers on record)
+      - [ ] 2026 report filed
+      - [ ] Receipts saved to Drive
+  - title: "File back Form 990-N for FYE 6/2025 and 6/2026"
+    labels: [ws:irs, needs:filing]
+    milestone: "M3 501(c)(3) filed"
+    body: |
+      See orgs/hcf/filings/04-irs-annual-returns-and-ma-dor.md. Three missed years = automatic revocation; third year is FY2027 (due 2027-11-15).
+      - [ ] CPA confirms approach (any money received for HCF by others?)
+      - [ ] After 1023-EZ submitted, officer calls IRS 877-829-5500 to enable 990-N
+      - [ ] 990-N FY2025 filed
+      - [ ] 990-N FY2026 filed
   - title: "Finish 1023-EZ narrative"
     labels: [ws:irs, priority:now]
     milestone: "M3 501(c)(3) filed"
@@ -67,10 +79,20 @@ issues:
   - title: "File Form 1023-EZ (deadline for retroactive exemption: 2027-04-24)"
     labels: [ws:irs, needs:filing, needs:signature]
     milestone: "M3 501(c)(3) filed"
-    body: Pay $275 via Pay.gov. Blocked by Articles amendment + board action.
-  - title: "Register with MA AG (Form PC + Schedule A-2) before revenue exceeds $5k"
+    body: |
+      Eligibility check + prefilled answers: orgs/hcf/filings/02-form-1023-ez-worksheet.md. Pay $275 via Pay.gov. Target 2027-03-15.
+      Blocked by Articles amendment + board action.
+      - [ ] Board confirms 3-year receipts stay ≤ $50k (else full Form 1023)
+      - [ ] Confirm Part III line 8 (foreign activities) and line 9 (insider transactions)
+      - [ ] Pick NTEE code (recommended E70)
+  - title: "Register with MA AG Non-Profit/Public Charities Division (Form PC FY2026)"
     labels: [ws:state, needs:filing]
-    milestone: "M3 501(c)(3) filed"
+    milestone: "M2 Filings & setup"
+    body: |
+      AG says every charity organized in MA must register (the $5k small-org rule is from the solicitation statute; confirm with counsel before relying on it). HCF registers as "after initial FYE": $100 + Form PC $35. Guide: orgs/hcf/filings/03-ma-ag-charity-registration.md
+      - [ ] Bylaws adopted, officers elected (attachments)
+      - [ ] Ask Division whether a Form PC for FYE 6/2025 is also needed
+      - [ ] Registration submitted; AG account number recorded
   - title: "Bind D&O insurance (+ general liability, volunteer accident)"
     labels: [ws:insurance, needs:decision, priority:now]
     milestone: "M2 Filings & setup"
@@ -118,3 +140,7 @@ issues:
     labels: [ws:records]
   - title: "Set annual compliance reminders (calendar)"
     labels: [ws:state, ws:irs]
+    body: Import orgs/hcf/compliance.ics into the HCF Google Calendar (generated from orgs/hcf/deadlines.yaml by scripts/make_ics.py).
+  - title: "Apply for MA sales tax exemption (ST-2) after determination letter"
+    labels: [ws:state]
+    body: MassTaxConnect > Application for Registration. See orgs/hcf/filings/04-irs-annual-returns-and-ma-dor.md

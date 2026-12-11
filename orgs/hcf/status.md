@@ -20,13 +20,15 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 - [ ] Conflict of interest policy (Kalman is Managing Director and owns Viv, which provides services to HCF → related-party)
 - [ ] Board approves filing; officers list final
 - [ ] Pay $275 on Pay.gov and submit — **by 2027-04-24**
-- [ ] ⚠️ Form 990-N for FYE 6/30/2025 (due 11/15/2025) and FYE 6/30/2026 (due 11/15/2026): no evidence filed. *Confirm with CPA* how to handle pre-determination years.
+- [~] Eligibility worksheet run 2026-12-11: eligible for 1023-EZ if 3-year receipts stay ≤ $50k and Articles are amended. Prefilled answers: [`filings/02-form-1023-ez-worksheet.md`](filings/02-form-1023-ez-worksheet.md)
+- [ ] ⚠️ Form 990-N for FYE 6/30/2025 (due 11/15/2025) and FYE 6/30/2026 (due 11/15/2026): not filed. File late after the 1023-EZ is in (officer calls IRS 877-829-5500 first). Third missed year (FY2027) would trigger automatic revocation. See [`filings/04-irs-annual-returns-and-ma-dor.md`](filings/04-irs-annual-returns-and-ma-dor.md)
 
 ## 3. Massachusetts state compliance
-- [ ] ⚠️⚠️ **SOC annual reports for 2025 and 2026 were NOT filed** — CorpSearch filing history (checked 2026-12-11) shows only the Articles of Organization. Two missed years can trigger involuntary dissolution (c.180 §26A). File both now.
+- [ ] ⚠️⚠️ **SOC annual reports for 2025 and 2026 were NOT filed** — CorpSearch filing history (checked 2026-12-11) shows only the Articles of Organization. Two missed years → default notice, then charter revocation if not filed within 90 days (c.180 §26A). File both now: [`filings/01-ma-annual-reports-2025-2026.md`](filings/01-ma-annual-reports-2025-2026.md).
 - [ ] ⚠️ **State record shows Roxana Osvart as Treasurer and sole Director.** She now lives in Hungary but may stay on (undecided). A director living abroad is fine; she'd sign electronically. If the Treasurer role moves to Balint, file a Certificate of Change after the board votes.
 - [ ] ⚠️ Only one director on record; MA practice/AG expectation is at least 3.
-- [~] AG registration: relying on small-org exemption (≤ $5k, ≤ 10 donors, all volunteers). Budget projects $11.5k revenue and grants are being pursued → **register (Form PC + Schedule A-2) before revenue crosses the exemption**, not only after 501(c)(3).
+- [ ] ⚠️ AG registration: not registered. The AG says every charity organized in MA must register; the ≤ $5k / ≤ 10 donors rule HCF was relying on is in the solicitation statute. **Register now** as an entity past its first FYE ($100 + $35 Form PC). See [`filings/03-ma-ag-charity-registration.md`](filings/03-ma-ag-charity-registration.md).
+- Filing guides with prefilled values: [`filings/`](filings/) (annual reports, 1023-EZ, AG, 990-N + DOR).
 
 ## 4. Governance & board
 - [x] Board meeting held 2025-01-20 (notes in "board meeting notes"; decided Corporation structure)
