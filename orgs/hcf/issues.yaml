@@ -12,10 +12,10 @@ issues:
     labels: [ws:board, needs:decision, priority:now]
     milestone: "M1 Board action"
     body: |
-      Docs conflict: Balint Treasurer + Jon Secretary vs Szilvia Secretary; Articles list Balint as Clerk; Roxana (Treasurer/Director on record) has left.
-      - [ ] President
-      - [ ] Treasurer
-      - [ ] Clerk/Secretary
+      Roxana (Treasurer/Director on record) has left. Plan: elect Jon as Clerk/Secretary in the board consent (he is willing, not yet elected).
+      - [ ] President: Agnes (continuing)
+      - [ ] Treasurer: Balint (confirm willing; currently Clerk on record)
+      - [x] Clerk/Secretary: Jon agreed to serve; elect in board consent
       - [ ] Directors (≥3): Agnes, Balint, Jon?, Adam Weinberg?
   - title: "Assemble board packet"
     labels: [ws:board, priority:now]

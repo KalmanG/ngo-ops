@@ -32,7 +32,7 @@ Legend: `[x]` done (evidence) · `[~]` reported done, not verified / partly done
 - [x] Board meeting held 2025-01-20 (notes in "board meeting notes"; decided Corporation structure)
 - [ ] No board meeting minutes since Jan 2025 (May 2025 was "not a board meeting")
 - [~] Board meeting agenda drafted (HCF_Board_Meeting_Agenda.docx, Jul 2026) — not held
-- [ ] Decide officer slate — **docs conflict**: Registration To-Do says Balint Treasurer + Jon Secretary; "Decisions" section says Szilvia Secretary; Articles list Balint as Clerk
+- [~] Officer slate: **Jon to be elected Clerk/Secretary** (willing, per Kalman 2026-12-11; not yet elected). Balint moves from Clerk to Treasurer (to confirm he's willing). Agnes stays President
 - [ ] Vote in Jon (and others: Adam Weinberg confirmed interest) to reach ≥ 3 directors
 - [ ] Board role description / expectations agreement
 - [ ] Advisory circle for non-board supporters
