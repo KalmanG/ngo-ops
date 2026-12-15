@@ -12,6 +12,7 @@
 - [ ] Board orientation packet (mission, bylaws, budget, policies, last minutes)
 - [ ] Advisory council (non-fiduciary) defined separately from the board
 - [ ] Succession: who signs when an officer leaves
+- [ ] Board recruitment plan with target size, skills matrix and prospect pipeline (`playbook/templates/board-recruitment-plan.md`)
 
 ## Annual meeting checklist
 - [ ] Re-elect (or replace) directors whose terms end this year; record the vote
