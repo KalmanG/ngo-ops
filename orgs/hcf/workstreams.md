@@ -5,7 +5,7 @@ Each workstream maps to a GitHub label `ws:<name>`. Issues live in this repo.
 | # | Workstream | Goal | Critical next step | Owner (per docs) |
 |---|---|---|---|---|
 | 1 | **Legal cleanup** | Articles and state record are correct | Articles of Amendment (purpose + dissolution); Certificate of Change of officers | Agnes / counsel |
-| 2 | **Board & governance** | ≥ 3 directors, officers set, decisions on record | Hold board meeting or sign unanimous written consent | Agnes / Kalman |
+| 2 | **Board & governance** | ≥ 3 directors, officers set, decisions on record; board grows to a target size with a majority independent | Sign unanimous written consent; then run the [recruitment plan](board-recruitment-plan.md) | Agnes / Kalman |
 | 3 | **501(c)(3) filing** | Determination letter | Finish narrative, adopt COI, file 1023-EZ before 2027-04-24 | Kalman / Ashley / Agnes |
 | 4 | **Policies** | Core policies adopted | Adopt COI, whistleblower, retention, gift acceptance | Board |
 | 5 | **Budget & finance** | Board-approved budget, bank, books | Approve FY27 budget; open bank account; QuickBooks | Treasurer |
@@ -23,4 +23,5 @@ Each workstream maps to a GitHub label `ws:<name>`. Issues live in this repo.
 2. **Board action (one meeting or written consent):** adopt bylaws, elect officers/directors, adopt policies, approve budget, approve agreements (Kalman recused), authorize bank + 1023-EZ + filings.
 3. **Within 2 weeks after:** Certificate of Change (SOC), Articles of Amendment, verify/file annual reports, open bank account, bind D&O.
 4. **By Feb 2027:** file 1023-EZ (well ahead of the 2027-04-24 cutoff); register with MA AG.
-5. **Ongoing:** quarterly board meetings with impact dashboard.
+5. **Jan–Apr 2027:** board recruitment per [`board-recruitment-plan.md`](board-recruitment-plan.md): skills gaps, prospects, invitations; elect new directors at the April annual meeting.
+6. **Ongoing:** quarterly board meetings with impact dashboard.

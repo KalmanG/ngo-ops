@@ -1,6 +1,6 @@
 # Board impact presentation — reusable template
 
-A 10–12 slide deck for a quarterly or annual board meeting (about 15 minutes plus votes).
+An 11–13 slide deck for a quarterly or annual board meeting (about 15 minutes plus votes).
 Copy this file to `orgs/<org>/board-impact-deck.md`, fill the brackets, then build slides from it.
 
 **Rules**
@@ -34,9 +34,10 @@ Copy this file to `orgs/<org>/board-impact-deck.md`, fill the brackets, then bui
 7. **Money** — budget vs actual table, in-kind and volunteer hours; one card on why actuals look the way they do; one on the grant pipeline.
 8. **Organizational health** — status table with words, not only colors: Done / Overdue / Due <date> / Not adopted / Check with CPA. Name the consequence of each overdue item.
 9. **What's next** — 3 priorities with a target each; program KPIs for next period.
-10. **Asks of the board** — votes (ideally one written consent), introductions, gifts.
-11. **Numbers still needed** — item / likely source / slide. Delete before presenting.
-12. **Appendix** — metric definitions and sources, kept stable between meetings.
+10. **Growing the board** — target size and date, skills gaps, recruiting steps, commitment asked; from `board-recruitment-plan.md`.
+11. **Asks of the board** — votes (ideally one written consent), introductions, gifts.
+12. **Numbers still needed** — item / likely source / slide. Delete before presenting.
+13. **Appendix** — metric definitions and sources, kept stable between meetings.
 
 ## Speaker-note prompts
 - Cover: the two jobs of this meeting (show impact, get the votes).

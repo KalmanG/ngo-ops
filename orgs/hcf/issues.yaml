@@ -144,3 +144,14 @@ issues:
   - title: "Apply for MA sales tax exemption (ST-2) after determination letter"
     labels: [ws:state]
     body: MassTaxConnect > Application for Registration. See orgs/hcf/filings/04-irs-annual-returns-and-ma-dor.md
+  - title: "Board recruitment: grow the board to the target size"
+    labels: [ws:board]
+    body: |
+      Plan: orgs/hcf/board-recruitment-plan.md
+      - [ ] Board agrees target size and date
+      - [ ] Finish Board Member Brief and application form
+      - [ ] Skills matrix of current directors
+      - [ ] Each director names 2 prospects
+      - [ ] Invitations and conversations
+      - [ ] Elect new directors (April annual meeting); Certificate of Change
+      - [ ] Define the advisory circle
